@@ -1,0 +1,121 @@
+order_id,restaurant_name,cuisine,city,order_value,delivery_time_min,rating
+ORD1000,Spice Route,North Indian,Patna,247.0,44.0,3.5
+ORD1001,South Spice,South Indian,Danapur,143.0,16.0,4.8
+ORD1002,Momo Express,Tibetan,Patna,439.0,32.0,5.0
+ORD1003,Curry Leaf Kitchen,South Indian,Patna,129.0,35.0,4.8
+ORD1004,Curry Leaf Kitchen,South Indian,Patna,334.0,36.0,
+ORD1005,Biryani House,Biryani,Patna,612.0,31.0,
+ORD1006,Spice Route,North Indian,Patna,190.0,22.0,3.0
+ORD1007,Momo Express,Tibetan,Patna,4200.0,36.0,4.0
+ORD1008,Green Bowl Cafe,Healthy,Patna,434.0,46.0,3.5
+ORD1009,Spice Route,North Indian,Patna,320.0,23.0,4.2
+ORD1010,Pizza Junction,Italian,Bailey Road,550.0,30.0,4.5
+ORD1011,Sweet Tooth Bakery,Desserts,Patna,507.0,30.0,4.5
+ORD1012,South Spice,South Indian,Danapur,332.0,30.0,4.8
+ORD1013,South Spice,South Indian,Danapur,200.0,27.0,4.0
+ORD1014,South Spice,South Indian,Danapur,312.0,32.0,4.5
+ORD1015,South Spice,South Indian,Danapur,513.0,43.0,4.0
+ORD1016,Pizza Junction,Italian,Bailey Road,560.0,38.0,4.0
+ORD1017,Tandoori Nights,North Indian,Patna,321.0,46.0,
+ORD1018,Biryani House,Biryani,Patna,142.0,42.0,5.0
+ORD1019,Curry Leaf Kitchen,South Indian,Patna,184.0,37.0,4.5
+ORD1020,Pizza Junction,Italian,Bailey Road,494.0,46.0,
+ORD1021,Wok This Way,Chinese,Danapur,329.0,37.0,4.5
+ORD1022,Tandoori Nights,North Indian,Patna,333.0,40.0,3.0
+ORD1023,Sweet Tooth Bakery,Desserts,Patna,237.0,32.0,4.8
+ORD1024,South Spice,South Indian,Danapur,234.0,34.0,4.5
+ORD1025,Momo Express,Tibetan,Patna,607.0,29.0,4.0
+ORD1026,Curry Leaf Kitchen,South Indian,Patna,502.0,41.0,3.5
+ORD1027,Biryani House,Biryani,Patna,291.0,26.0,4.0
+ORD1028,Pizza Junction,Italian,Bailey Road,419.0,39.0,
+ORD1029,Curry Leaf Kitchen,South Indian,Patna,454.0,33.0,4.2
+ORD1030,Curry Leaf Kitchen,South Indian,Patna,844.0,42.0,4.8
+ORD1031,Green Bowl Cafe,Healthy,Patna,224.0,39.0,4.5
+ORD1032,Spice Route,North Indian,Patna,451.0,47.0,4.5
+ORD1033,Pizza Junction,Italian,Bailey Road,606.0,39.0,4.0
+ORD1034,Biryani House,Biryani,Patna,797.0,23.0,5.0
+ORD1035,Spice Route,North Indian,Patna,283.0,34.0,
+ORD1036,Biryani House,Biryani,Patna,327.0,26.0,4.5
+ORD1037,Biryani House,Biryani,Patna,552.0,30.0,4.5
+ORD1038,Green Bowl Cafe,Healthy,Patna,166.0,45.0,4.5
+ORD1039,Momo Express,Tibetan,Patna,473.0,38.0,5.0
+ORD1040,Tandoori Nights,North Indian,Patna,987.0,78.0,4.0
+ORD1041,South Spice,South Indian,Danapur,497.0,27.0,4.2
+ORD1042,South Spice,South Indian,Danapur,120.0,34.0,4.2
+ORD1043,Wok This Way,Chinese,Danapur,255.0,25.0,4.2
+ORD1044,Spice Route,North Indian,Patna,288.0,29.0,3.5
+ORD1045,Sweet Tooth Bakery,Desserts,Patna,672.0,36.0,4.0
+ORD1046,Curry Leaf Kitchen,South Indian,Patna,371.0,42.0,4.0
+ORD1047,Biryani House,Biryani,Patna,143.0,38.0,
+ORD1048,Momo Express,Tibetan,Patna,392.0,18.0,4.2
+ORD1049,South Spice,South Indian,Danapur,431.0,36.0,4.5
+ORD1050,South Spice,South Indian,Danapur,307.0,35.0,4.5
+ORD1051,Tandoori Nights,North Indian,Patna,232.0,37.0,4.2
+ORD1052,Wok This Way,Chinese,Danapur,1038.0,45.0,
+ORD1053,Curry Leaf Kitchen,South Indian,Patna,607.0,20.0,
+ORD1054,Curry Leaf Kitchen,South Indian,Patna,633.0,30.0,4.5
+ORD1055,Spice Route,North Indian,Patna,371.0,38.0,4.2
+ORD1056,Pizza Junction,Italian,Bailey Road,281.0,23.0,3.0
+ORD1057,Tandoori Nights,North Indian,Patna,315.0,44.0,4.2
+ORD1058,South Spice,South Indian,Danapur,3850.0,37.0,4.2
+ORD1059,Momo Express,Tibetan,Patna,836.0,40.0,4.0
+ORD1060,Sweet Tooth Bakery,Desserts,Patna,379.0,30.0,4.5
+ORD1061,South Spice,South Indian,Danapur,746.0,40.0,4.5
+ORD1062,Wok This Way,Chinese,Danapur,323.0,41.0,4.5
+ORD1063,Sweet Tooth Bakery,Desserts,Patna,501.0,36.0,4.5
+ORD1064,Curry Leaf Kitchen,South Indian,Patna,443.0,36.0,4.5
+ORD1065,Wok This Way,Chinese,Danapur,178.0,36.0,4.2
+ORD1066,Sweet Tooth Bakery,Desserts,Patna,886.0,28.0,4.8
+ORD1067,Wok This Way,Chinese,Danapur,328.0,33.0,4.5
+ORD1068,Spice Route,North Indian,Patna,212.0,33.0,4.2
+ORD1069,Curry Leaf Kitchen,South Indian,Patna,555.0,37.0,4.5
+ORD1070,South Spice,South Indian,Danapur,402.0,41.0,4.2
+ORD1071,Tandoori Nights,North Indian,Patna,479.0,27.0,4.5
+ORD1072,Curry Leaf Kitchen,South Indian,Patna,423.0,33.0,4.5
+ORD1073,Tandoori Nights,North Indian,Patna,120.0,44.0,4.8
+ORD1074,Momo Express,Tibetan,Patna,251.0,29.0,5.0
+ORD1075,Curry Leaf Kitchen,South Indian,Patna,245.0,28.0,4.2
+ORD1076,Wok This Way,Chinese,Danapur,629.0,35.0,4.5
+ORD1077,Green Bowl Cafe,Healthy,Patna,410.0,40.0,4.8
+ORD1078,Pizza Junction,Italian,Bailey Road,515.0,34.0,4.2
+ORD1079,Momo Express,Tibetan,Patna,338.0,43.0,4.8
+ORD1080,Sweet Tooth Bakery,Desserts,Patna,528.0,40.0,4.2
+ORD1081,Curry Leaf Kitchen,South Indian,Patna,372.0,40.0,
+ORD1082,Tandoori Nights,North Indian,Patna,358.0,38.0,3.5
+ORD1083,Biryani House,Biryani,Patna,442.0,50.0,4.8
+ORD1084,Momo Express,Tibetan,Patna,423.0,33.0,3.5
+ORD1085,South Spice,South Indian,Danapur,1200.0,20.0,4.0
+ORD1086,Spice Route,North Indian,Patna,249.0,45.0,4.2
+ORD1087,Wok This Way,Chinese,Danapur,167.0,31.0,4.0
+ORD1088,South Spice,South Indian,Danapur,474.0,35.0,4.2
+ORD1089,Biryani House,Biryani,Patna,268.0,43.0,
+ORD1090,Curry Leaf Kitchen,South Indian,Patna,120.0,82.0,3.0
+ORD1091,Biryani House,Biryani,Patna,218.0,25.0,4.8
+ORD1092,Biryani House,Biryani,Patna,1071.0,23.0,4.8
+ORD1093,Wok This Way,Chinese,Danapur,245.0,28.0,4.2
+ORD1094,Biryani House,Biryani,Patna,135.0,37.0,4.0
+ORD1095,Green Bowl Cafe,Healthy,Patna,1039.0,38.0,4.5
+ORD1096,Green Bowl Cafe,Healthy,Patna,214.0,36.0,3.5
+ORD1097,Momo Express,Tibetan,Patna,1377.0,24.0,4.2
+ORD1098,Momo Express,Tibetan,Patna,331.0,18.0,5.0
+ORD1099,Tandoori Nights,North Indian,Patna,888.0,34.0,5.0
+ORD1100,Biryani House,Biryani,Patna,354.0,31.0,4.8
+ORD1101,Tandoori Nights,North Indian,Patna,4600.0,37.0,4.2
+ORD1102,Biryani House,Biryani,Patna,376.0,39.0,4.5
+ORD1103,Spice Route,North Indian,Patna,355.0,35.0,
+ORD1104,South Spice,South Indian,Danapur,454.0,39.0,4.2
+ORD1105,South Spice,South Indian,Danapur,511.0,36.0,4.5
+ORD1106,South Spice,South Indian,Danapur,437.0,38.0,3.0
+ORD1107,Momo Express,Tibetan,Patna,415.0,29.0,
+ORD1108,Curry Leaf Kitchen,South Indian,Patna,270.0,33.0,4.5
+ORD1109,South Spice,South Indian,Danapur,383.0,35.0,4.0
+ORD1110,Green Bowl Cafe,Healthy,Patna,834.0,40.0,4.0
+ORD1111,South Spice,South Indian,Danapur,263.0,31.0,
+ORD1112,Pizza Junction,Italian,Bailey Road,461.0,38.0,5.0
+ORD1113,Curry Leaf Kitchen,South Indian,Patna,710.0,32.0,4.5
+ORD1114,Pizza Junction,Italian,Bailey Road,513.0,33.0,4.8
+ORD1115,Pizza Junction,Italian,Bailey Road,632.0,40.0,5.0
+ORD1116,Spice Route,North Indian,Patna,212.0,20.0,4.0
+ORD1117,Tandoori Nights,North Indian,Patna,461.0,25.0,4.2
+ORD1118,Green Bowl Cafe,Healthy,Patna,345.0,24.0,4.2
+ORD1119,Tandoori Nights,North Indian,Patna,353.0,18.0,3.5
