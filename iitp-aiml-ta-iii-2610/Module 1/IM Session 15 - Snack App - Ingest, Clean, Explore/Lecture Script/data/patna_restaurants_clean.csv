@@ -1,0 +1,5 @@
+id,name,city,cuisine,rating,menu_highlights,hours_open,hours_close
+101,Spice Route,Patna,North Indian,4.5,"['Butter Chicken', 'Dal Makhani']",11:00,23:00
+102,Curry Leaf Kitchen,Patna,South Indian,4.2,"['Masala Dosa', 'Idli Sambar']",08:00,22:00
+103,Momo Express,Patna,Tibetan,4.8,"['Steamed Momos', 'Thukpa']",12:00,23:30
+106,Biryani House,Patna,Biryani,4.6,"['Hyderabadi Biryani', 'Kebabs']",11:30,23:00
