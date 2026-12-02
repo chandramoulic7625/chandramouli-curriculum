@@ -22,6 +22,8 @@ chandramouli-curriculum/
 | Batch ID (INI sheet) | Folder |
 |---|---|
 | IIITD-DSAIML-EN-I-2611 | [iiitd-dsaiml-en-i-2611/](iiitd-dsaiml-en-i-2611/) |
+| IIITD-DSAIML-TA-I-2611 | [iiitd-dsaiml-ta-i-2611/](iiitd-dsaiml-ta-i-2611/) |
+| IITP-AIML-TA-III-2610 | [iitp-aiml-ta-iii-2610/](iitp-aiml-ta-iii-2610/) |
 
 ## Naming rules
 
