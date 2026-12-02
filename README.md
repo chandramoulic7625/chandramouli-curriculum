@@ -17,6 +17,10 @@ chandramouli-curriculum/
             └── lecture-script.md
 ```
 
+Batches created before the layout above use the calendar-title layout instead:
+`<batch-id>/Module N/<Session title as per calendar>/Lecture Script/instructor_script.md` and `.../Pre reads/pre_read.md`
+(IIITD-DSAIML-EN-I-2611, IITP-AIML-TA-III-2610). Each batch README says which layout it uses.
+
 ## Batches
 
 | Batch ID (INI sheet) | Folder |
