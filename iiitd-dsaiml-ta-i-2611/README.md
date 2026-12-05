@@ -11,14 +11,14 @@ Tutorial Sessions 1–3 (60 min each) have no topics yet, so they have no docs.
 
 | Lecture | Session | Duration | Folder |
 |---|---|---|---|
-| 01 | 1.1 Foundations of Data and Data Collection | 120 min | [lecture-01-foundations-of-data-and-data-collection](module-00-pre-program-foundation-bridge/lecture-01-foundations-of-data-and-data-collection/) |
-| 02 | 1.2 What Is Programming: Basics Without Code | 120 min | [lecture-02-what-is-programming-basics-without-code](module-00-pre-program-foundation-bridge/lecture-02-what-is-programming-basics-without-code/) |
+| 01 | 1.1 Foundations of Data and Data Collection | 120 min | [lecture-01-foundations-of-data-and-data-collection](module-0-filler%20sessions/lecture-01-foundations-of-data-and-data-collection/) |
+| 02 | 1.2 What Is Programming: Basics Without Code | 120 min | [lecture-02-what-is-programming-basics-without-code](module-0-filler%20sessions/lecture-02-what-is-programming-basics-without-code/) |
 | — | Tutorial Session 1 | 60 min | TBD |
-| 03 | 2.1 How Data and Programming Power Data Science | 120 min | [lecture-03-how-data-and-programming-power-data-science](module-00-pre-program-foundation-bridge/lecture-03-how-data-and-programming-power-data-science/) |
-| 04 | 2.2 Maths for Data Science | 120 min | [lecture-04-maths-for-data-science](module-00-pre-program-foundation-bridge/lecture-04-maths-for-data-science/) |
+| 03 | 2.1 How Data and Programming Power Data Science | 120 min | [lecture-03-how-data-and-programming-power-data-science](module-0-filler%20sessions/lecture-03-how-data-and-programming-power-data-science/) |
+| 04 | 2.2 Maths for Data Science | 120 min | [lecture-04-maths-for-data-science](module-0-filler%20sessions/lecture-04-maths-for-data-science/) |
 | — | Tutorial Session 2 | 60 min | TBD |
-| 05 | 3.1 How a Data Scientist Approaches a Problem Statement | 120 min | [lecture-05-how-a-data-scientist-approaches-a-problem-statement](module-00-pre-program-foundation-bridge/lecture-05-how-a-data-scientist-approaches-a-problem-statement/) |
-| 06 | 3.2 AI in Data Science: How It Helps | 120 min | [lecture-06-ai-in-data-science-how-it-helps](module-00-pre-program-foundation-bridge/lecture-06-ai-in-data-science-how-it-helps/) |
+| 05 | 3.1 How a Data Scientist Approaches a Problem Statement | 120 min | [lecture-05-how-a-data-scientist-approaches-a-problem-statement](module-0-filler%20sessions/lecture-05-how-a-data-scientist-approaches-a-problem-statement/) |
+| 06 | 3.2 AI in Data Science: How It Helps | 120 min | [lecture-06-ai-in-data-science-how-it-helps](module-0-filler%20sessions/lecture-06-ai-in-data-science-how-it-helps/) |
 | — | Tutorial Session 3 | 60 min | TBD |
 
 ## Module 1 — Generative AI & Data Foundations
