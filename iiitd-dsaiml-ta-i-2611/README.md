@@ -2,9 +2,28 @@
 
 Folder layout follows the root [README](../README.md): `module-NN-<topic>/lecture-NN-<topic>/` with `pre-read.md` and `lecture-script.md`.
 
+> **Status:** the batch start planned for December 2026 is **postponed to January 2027** (low enrolment). The dates below are from the original December calendar and will change once the new calendar is out.
+
+## Module 0 — Pre-Program: Foundation Bridge (filler sessions)
+
+Filler sessions are **separate from the curriculum modules**. They run before Module 1 for beginners. Dates are TBD.
+Tutorial Sessions 1–3 (60 min each) have no topics yet, so they have no docs.
+
+| Lecture | Session | Duration | Folder |
+|---|---|---|---|
+| 01 | 1.1 Foundations of Data and Data Collection | 120 min | [lecture-01-foundations-of-data-and-data-collection](module-00-pre-program-foundation-bridge/lecture-01-foundations-of-data-and-data-collection/) |
+| 02 | 1.2 What Is Programming: Basics Without Code | 120 min | [lecture-02-what-is-programming-basics-without-code](module-00-pre-program-foundation-bridge/lecture-02-what-is-programming-basics-without-code/) |
+| — | Tutorial Session 1 | 60 min | TBD |
+| 03 | 2.1 How Data and Programming Power Data Science | 120 min | [lecture-03-how-data-and-programming-power-data-science](module-00-pre-program-foundation-bridge/lecture-03-how-data-and-programming-power-data-science/) |
+| 04 | 2.2 Maths for Data Science | 120 min | [lecture-04-maths-for-data-science](module-00-pre-program-foundation-bridge/lecture-04-maths-for-data-science/) |
+| — | Tutorial Session 2 | 60 min | TBD |
+| 05 | 3.1 How a Data Scientist Approaches a Problem Statement | 120 min | [lecture-05-how-a-data-scientist-approaches-a-problem-statement](module-00-pre-program-foundation-bridge/lecture-05-how-a-data-scientist-approaches-a-problem-statement/) |
+| 06 | 3.2 AI in Data Science: How It Helps | 120 min | [lecture-06-ai-in-data-science-how-it-helps](module-00-pre-program-foundation-bridge/lecture-06-ai-in-data-science-how-it-helps/) |
+| — | Tutorial Session 3 | 60 min | TBD |
+
 ## Module 1 — Generative AI & Data Foundations
 
-| Lecture | Calendar title | Date | Folder |
+| Lecture | Calendar title | Date (Dec calendar, to be revised) | Folder |
 |---|---|---|---|
 | 01 | Academic Session 1 - How AI and LLMs Work with Prompts | 2026-12-09 | [lecture-01-how-ai-and-llms-work-with-prompts](module-01-generative-ai-and-data-foundations/lecture-01-how-ai-and-llms-work-with-prompts/) |
 | 02 | Academic Session 2 - Your AI Toolkit: What to Use When | 2026-12-14 | [lecture-02-your-ai-toolkit-what-to-use-when](module-01-generative-ai-and-data-foundations/lecture-02-your-ai-toolkit-what-to-use-when/) |
