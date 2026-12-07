@@ -1,0 +1,21 @@
+# IIITD-DSAIML-TE-I-2611
+
+Folder layout follows the root [README](../README.md): `module-NN-<topic>/lecture-NN-<topic>/` with `pre-read.md` and `lecture-script.md`.
+
+> **Status:** the batch start was postponed to **January 2027** (low enrolment). The dates below come from the current TE-I calendar and may change.
+
+## Module 0 — Pre-Program: Foundation Bridge (filler sessions)
+
+Filler sessions are **separate from the curriculum modules**. TE-I uses the same filler sheet as IIITD-DSAIML-TA-I-2611, so these docs are the same as [TA-I's Module 0](../iiitd-dsaiml-ta-i-2611/module-0-filler%20sessions/).
+Tutorial sessions have no topics yet, so they have no docs. Sessions 3.1 and 3.2 are in the filler sheet but not yet in the TE-I calendar.
+
+| Lecture | Session | Duration | Date (TE-I calendar) | Folder |
+|---|---|---|---|---|
+| 01 | 1.1 Foundations of Data and Data Collection | 120 min | 2026-12-09 | [lecture-01-foundations-of-data-and-data-collection](module-0-filler%20sessions/lecture-01-foundations-of-data-and-data-collection/) |
+| 02 | 1.2 What Is Programming: Basics Without Code | 120 min | 2026-12-14 | [lecture-02-what-is-programming-basics-without-code](module-0-filler%20sessions/lecture-02-what-is-programming-basics-without-code/) |
+| — | Tutorial Session (on Session 1) | 60 min | 2026-12-11 | TBD |
+| 03 | 2.1 How Data and Programming Power Data Science | 120 min | 2026-12-16 | [lecture-03-how-data-and-programming-power-data-science](module-0-filler%20sessions/lecture-03-how-data-and-programming-power-data-science/) |
+| — | Tutorial Session | 60 min | 2026-12-18 | TBD |
+| 04 | 2.2 Maths for Data Science | 120 min | 2026-12-21 | [lecture-04-maths-for-data-science](module-0-filler%20sessions/lecture-04-maths-for-data-science/) |
+| 05 | 3.1 How a Data Scientist Approaches a Problem Statement | 120 min | Not in calendar | [lecture-05-how-a-data-scientist-approaches-a-problem-statement](module-0-filler%20sessions/lecture-05-how-a-data-scientist-approaches-a-problem-statement/) |
+| 06 | 3.2 AI in Data Science: How It Helps | 120 min | Not in calendar | [lecture-06-ai-in-data-science-how-it-helps](module-0-filler%20sessions/lecture-06-ai-in-data-science-how-it-helps/) |
