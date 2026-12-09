@@ -2,6 +2,8 @@
 
 Layout: `Module N/<Session title as per calendar>/` with `Lecture Script/instructor_script.md` and `Pre reads/pre_read.md`.
 
+Each session folder also has `Mentimeter/mentimeter_questions.csv`: 10 real-life quiz questions (banks, loans, stores and sales, vehicles, shopping, phones). Each one introduces new everyday terms and asks students to apply the session's concept.
+
 | Module | Session (calendar title) | Date |
 |---|---|---|
 | Module 1 | Academic session 4 - AI for Documents and Research | — |
