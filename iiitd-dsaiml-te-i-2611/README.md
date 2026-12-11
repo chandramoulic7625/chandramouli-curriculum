@@ -19,3 +19,15 @@ Tutorial sessions have no topics yet, so they have no docs. Sessions 3.1 and 3.2
 | 04 | 2.2 Maths for Data Science | 120 min | 2026-12-21 | [lecture-04-maths-for-data-science](module-0-filler%20sessions/lecture-04-maths-for-data-science/) |
 | 05 | 3.1 How a Data Scientist Approaches a Problem Statement | 120 min | Not in calendar | [lecture-05-how-a-data-scientist-approaches-a-problem-statement](module-0-filler%20sessions/lecture-05-how-a-data-scientist-approaches-a-problem-statement/) |
 | 06 | 3.2 AI in Data Science: How It Helps | 120 min | Not in calendar | [lecture-06-ai-in-data-science-how-it-helps](module-0-filler%20sessions/lecture-06-ai-in-data-science-how-it-helps/) |
+
+## Module 1 — Generative AI & Data Foundations
+
+The Module 1 curriculum (topics, outcomes, LO_IDs and tools) is identical to IIITD-DSAIML-TA-I-2611, so these docs are the same as [TA-I's Module 1](../iiitd-dsaiml-ta-i-2611/module-01-generative-ai-and-data-foundations/).
+Dates are from the current TE-I calendar. Its Module 1 dates overlap with the Module 0 filler dates, so expect them to change.
+
+| Lecture | Calendar title | Date (TE-I calendar) | Folder |
+|---|---|---|---|
+| 01 | Academic Session 1 - How AI and LLMs Work with Prompts | 2026-12-23 | [lecture-01-how-ai-and-llms-work-with-prompts](module-01-generative-ai-and-data-foundations/lecture-01-how-ai-and-llms-work-with-prompts/) |
+| 02 | Academic Session 2 - Your AI Toolkit: What to Use When | 2026-12-14 | [lecture-02-your-ai-toolkit-what-to-use-when](module-01-generative-ai-and-data-foundations/lecture-02-your-ai-toolkit-what-to-use-when/) |
+| 03 | Academic Session 3 - Prompting Patterns: Chaining Critique and Personas | 2026-12-16 | [lecture-03-prompting-patterns-chaining-critique-and-personas](module-01-generative-ai-and-data-foundations/lecture-03-prompting-patterns-chaining-critique-and-personas/) |
+| 04 | Academic Session 4 - AI for Documents and Research | 2026-12-21 | [lecture-04-ai-for-documents-and-research](module-01-generative-ai-and-data-foundations/lecture-04-ai-for-documents-and-research/) |

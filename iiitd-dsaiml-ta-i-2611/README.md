@@ -2,6 +2,8 @@
 
 Folder layout follows the root [README](../README.md): `module-NN-<topic>/lecture-NN-<topic>/` with `pre-read.md` and `lecture-script.md`.
 
+Every Module 0 and Module 1 lecture folder also has `mentimeter-questions.csv`: 10 multiple-choice questions set in real-life areas (banks, loans, e-commerce sales, shopping at named stores, vehicles, phones, esports, sports, crafts, school, college, movies). The questions cover every outcome of the session. Module 1 questions carry the curriculum LO_ID; filler sessions have no LO_IDs, so that column shows "—".
+
 > **Status:** the batch start planned for December 2026 is **postponed to January 2027** (low enrolment). The dates below are from the original December calendar and will change once the new calendar is out.
 
 ## Module 0 — Pre-Program: Foundation Bridge (filler sessions)

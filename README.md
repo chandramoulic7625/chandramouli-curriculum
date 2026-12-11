@@ -34,5 +34,5 @@ Batches created before the layout above use the calendar-title layout instead:
 
 - Lowercase and hyphens only.
 - Number modules and lectures with two digits: `module-01-<topic>`, `lecture-01-<topic>`.
-- Every lecture folder holds exactly two files: `pre-read.md` and `lecture-script.md`.
+- Every lecture folder holds `pre-read.md` and `lecture-script.md`, plus an optional `mentimeter-questions.csv`.
 - Everyone, including aligning SMEs, starts from the files in `templates/`.
