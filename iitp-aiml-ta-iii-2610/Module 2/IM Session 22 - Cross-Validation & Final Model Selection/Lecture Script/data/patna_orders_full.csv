@@ -1,0 +1,121 @@
+order_id,customer_id,restaurant_name,cuisine,delivery_area,city,distance_km,order_value,item_count,discount_amount,delivery_time_min,is_cancelled,refund_amount
+ORD1001,CUST129,South Spice,South Indian,Kurji,Danapur,0.8,143.0,2,0.0,16.0,0,0.0
+ORD1000,CUST101,Spice Route,North Indian,Frazer Road,Patna,16.0,247.0,2,0.0,44.0,0,0.0
+ORD1002,CUST125,Momo Express,Tibetan,Frazer Road,Patna,9.3,439.0,2,0.0,32.0,0,0.0
+ORD1003,CUST129,Curry Leaf Kitchen,South Indian,Ashok Rajpath,Patna,12.4,129.0,2,0.0,35.0,0,0.0
+ORD1004,CUST100,Curry Leaf Kitchen,South Indian,Frazer Road,Patna,17.5,334.0,2,33.0,36.0,0,0.0
+ORD1005,CUST103,Biryani House,Biryani,Digha,Patna,8.1,612.0,2,61.0,31.0,0,0.0
+ORD1006,CUST118,Spice Route,North Indian,Ashok Rajpath,Patna,8.8,190.0,1,28.0,22.0,0,0.0
+ORD1007,CUST120,Momo Express,Tibetan,Ashok Rajpath,Patna,17.1,4200.0,12,0.0,36.0,0,0.0
+ORD1008,CUST129,Green Bowl Cafe,Healthy,Rajendra Nagar,Patna,18.9,434.0,1,65.0,46.0,0,0.0
+ORD1009,CUST120,Spice Route,North Indian,Digha,Patna,5.8,320.0,2,64.0,23.0,0,0.0
+ORD1010,CUST123,Pizza Junction,Italian,Rajendra Nagar,Bailey Road,12.1,550.0,2,82.0,30.0,1,468.0
+ORD1011,CUST120,Sweet Tooth Bakery,Desserts,Frazer Road,Patna,13.8,507.0,2,0.0,30.0,0,0.0
+ORD1012,CUST104,South Spice,South Indian,Saguna More,Danapur,15.8,332.0,2,0.0,30.0,0,0.0
+ORD1013,CUST125,South Spice,South Indian,Khagaul,Danapur,11.4,200.0,1,40.0,27.0,0,0.0
+ORD1014,CUST129,South Spice,South Indian,Kankarbagh,Danapur,15.7,312.0,1,62.0,32.0,1,250.0
+ORD1015,CUST117,South Spice,South Indian,Frazer Road,Danapur,17.1,513.0,3,51.0,43.0,0,0.0
+ORD1016,CUST129,Pizza Junction,Italian,Jakkanpur,Bailey Road,13.5,560.0,2,0.0,38.0,0,0.0
+ORD1018,CUST129,Biryani House,Biryani,Anisabad,Patna,13.8,142.0,1,0.0,42.0,0,0.0
+ORD1017,CUST129,Tandoori Nights,North Indian,Gandhi Maidan,Patna,17.2,321.0,1,0.0,46.0,0,0.0
+ORD1019,CUST113,Curry Leaf Kitchen,South Indian,Frazer Road,Patna,14.1,184.0,1,37.0,37.0,0,0.0
+ORD1020,CUST113,Pizza Junction,Italian,Anisabad,Bailey Road,20.2,494.0,2,49.0,46.0,0,0.0
+ORD1021,CUST100,Wok This Way,Chinese,Frazer Road,Danapur,12.0,329.0,1,49.0,37.0,0,0.0
+ORD1022,CUST125,Tandoori Nights,North Indian,Agam Kuan,Patna,18.3,333.0,2,0.0,40.0,0,0.0
+ORD1024,CUST129,South Spice,South Indian,Ashok Rajpath,Danapur,13.0,234.0,1,0.0,34.0,0,0.0
+ORD1025,CUST123,Momo Express,Tibetan,Kurji,Patna,9.1,607.0,4,121.0,29.0,0,0.0
+ORD1023,CUST123,Sweet Tooth Bakery,Desserts,Gandhi Maidan,Patna,10.5,237.0,1,47.0,32.0,0,0.0
+ORD1026,CUST129,Curry Leaf Kitchen,South Indian,Saguna More,Patna,21.5,502.0,4,0.0,41.0,0,0.0
+ORD1028,CUST126,Pizza Junction,Italian,Kidwaipuri,Bailey Road,16.3,419.0,3,84.0,39.0,0,0.0
+ORD1027,CUST122,Biryani House,Biryani,Ashok Rajpath,Patna,6.9,291.0,2,58.0,26.0,0,0.0
+ORD1030,CUST125,Curry Leaf Kitchen,South Indian,Patliputra Colony,Patna,15.5,844.0,4,0.0,42.0,0,0.0
+ORD1029,CUST125,Curry Leaf Kitchen,South Indian,Kurji,Patna,16.7,454.0,2,91.0,33.0,0,0.0
+ORD1032,CUST121,Spice Route,North Indian,Ashok Rajpath,Patna,19.0,451.0,2,0.0,47.0,1,451.0
+ORD1031,CUST120,Green Bowl Cafe,Healthy,Shastri Nagar,Patna,18.6,224.0,1,0.0,39.0,0,0.0
+ORD1034,CUST101,Biryani House,Biryani,Digha,Patna,10.4,797.0,4,0.0,23.0,0,0.0
+ORD1033,CUST101,Pizza Junction,Italian,Kurji,Bailey Road,10.8,606.0,4,0.0,39.0,0,0.0
+ORD1035,CUST119,Spice Route,North Indian,Saguna More,Patna,16.2,283.0,2,0.0,34.0,0,0.0
+ORD1036,CUST125,Biryani House,Biryani,Saguna More,Patna,8.5,327.0,1,65.0,26.0,0,0.0
+ORD1037,CUST105,Biryani House,Biryani,Rajendra Nagar,Patna,8.7,552.0,4,0.0,30.0,0,0.0
+ORD1039,CUST129,Momo Express,Tibetan,Frazer Road,Patna,14.2,473.0,4,0.0,38.0,0,0.0
+ORD1038,CUST120,Green Bowl Cafe,Healthy,Frazer Road,Patna,20.4,166.0,1,17.0,45.0,0,0.0
+ORD1040,CUST119,Tandoori Nights,North Indian,Patliputra Colony,Patna,37.8,987.0,6,0.0,78.0,0,0.0
+ORD1042,CUST129,South Spice,South Indian,Kidwaipuri,Danapur,14.2,120.0,2,12.0,34.0,0,0.0
+ORD1043,CUST111,Wok This Way,Chinese,Jakkanpur,Danapur,6.8,255.0,1,38.0,25.0,0,0.0
+ORD1044,CUST113,Spice Route,North Indian,Rajendra Nagar,Patna,13.4,288.0,1,29.0,29.0,0,0.0
+ORD1041,CUST129,South Spice,South Indian,Frazer Road,Danapur,12.8,497.0,2,0.0,27.0,0,0.0
+ORD1048,CUST106,Momo Express,Tibetan,Digha,Patna,8.6,392.0,1,39.0,18.0,0,0.0
+ORD1045,CUST106,Sweet Tooth Bakery,Desserts,Kankarbagh,Patna,16.5,672.0,4,67.0,36.0,0,0.0
+ORD1046,CUST110,Curry Leaf Kitchen,South Indian,Frazer Road,Patna,21.7,371.0,3,56.0,42.0,0,0.0
+ORD1047,CUST129,Biryani House,Biryani,Jakkanpur,Patna,20.0,143.0,1,0.0,38.0,0,0.0
+ORD1051,CUST125,Tandoori Nights,North Indian,Ashok Rajpath,Patna,16.4,232.0,1,35.0,37.0,0,0.0
+ORD1049,CUST113,South Spice,South Indian,Kurji,Danapur,16.3,431.0,2,65.0,36.0,0,0.0
+ORD1050,CUST125,South Spice,South Indian,Frazer Road,Danapur,15.1,307.0,1,0.0,35.0,1,307.0
+ORD1054,CUST104,Curry Leaf Kitchen,South Indian,Digha,Patna,12.3,633.0,3,63.0,30.0,0,0.0
+ORD1052,CUST105,Wok This Way,Chinese,Frazer Road,Danapur,21.1,1038.0,5,0.0,45.0,0,0.0
+ORD1053,CUST129,Curry Leaf Kitchen,South Indian,Kidwaipuri,Patna,1.9,607.0,3,91.0,20.0,0,0.0
+ORD1056,CUST103,Pizza Junction,Italian,Frazer Road,Bailey Road,6.6,281.0,3,0.0,23.0,0,0.0
+ORD1055,CUST129,Spice Route,North Indian,Patliputra Colony,Patna,16.5,371.0,2,0.0,38.0,0,0.0
+ORD1058,CUST119,South Spice,South Indian,Digha,Danapur,10.2,3850.0,12,0.0,37.0,0,0.0
+ORD1057,CUST103,Tandoori Nights,North Indian,Digha,Patna,15.5,315.0,3,0.0,44.0,0,0.0
+ORD1059,CUST125,Momo Express,Tibetan,Patliputra Colony,Patna,20.0,836.0,3,0.0,40.0,0,0.0
+ORD1060,CUST111,Sweet Tooth Bakery,Desserts,Kurji,Patna,8.8,379.0,3,0.0,30.0,0,0.0
+ORD1064,CUST129,Curry Leaf Kitchen,South Indian,Anisabad,Patna,13.3,443.0,3,66.0,36.0,0,0.0
+ORD1063,CUST120,Sweet Tooth Bakery,Desserts,Digha,Patna,15.1,501.0,1,0.0,36.0,0,0.0
+ORD1061,CUST103,South Spice,South Indian,Digha,Danapur,15.4,746.0,6,0.0,40.0,0,0.0
+ORD1062,CUST112,Wok This Way,Chinese,Khagaul,Danapur,15.1,323.0,2,48.0,41.0,0,0.0
+ORD1065,CUST119,Wok This Way,Chinese,Patliputra Colony,Danapur,13.2,178.0,1,27.0,36.0,0,0.0
+ORD1067,CUST112,Wok This Way,Chinese,Patliputra Colony,Danapur,11.8,328.0,2,0.0,33.0,0,0.0
+ORD1066,CUST119,Sweet Tooth Bakery,Desserts,Frazer Road,Patna,8.7,886.0,5,0.0,28.0,0,0.0
+ORD1068,CUST120,Spice Route,North Indian,Ashok Rajpath,Patna,13.1,212.0,1,0.0,33.0,0,0.0
+ORD1072,CUST129,Curry Leaf Kitchen,South Indian,Digha,Patna,16.2,423.0,3,0.0,33.0,0,0.0
+ORD1071,CUST110,Tandoori Nights,North Indian,Frazer Road,Patna,10.2,479.0,2,48.0,27.0,0,0.0
+ORD1069,CUST108,Curry Leaf Kitchen,South Indian,Frazer Road,Patna,18.4,555.0,2,0.0,37.0,0,0.0
+ORD1070,CUST112,South Spice,South Indian,Frazer Road,Danapur,18.7,402.0,2,0.0,41.0,1,402.0
+ORD1076,CUST101,Wok This Way,Chinese,Frazer Road,Danapur,15.6,629.0,3,126.0,35.0,0,0.0
+ORD1075,CUST112,Curry Leaf Kitchen,South Indian,Kurji,Patna,11.3,245.0,1,0.0,28.0,0,0.0
+ORD1073,CUST122,Tandoori Nights,North Indian,Rajendra Nagar,Patna,18.0,120.0,2,0.0,44.0,0,0.0
+ORD1074,CUST105,Momo Express,Tibetan,Frazer Road,Patna,11.5,251.0,1,0.0,29.0,1,251.0
+ORD1079,CUST101,Momo Express,Tibetan,Frazer Road,Patna,18.8,338.0,2,51.0,43.0,0,0.0
+ORD1077,CUST120,Green Bowl Cafe,Healthy,Frazer Road,Patna,14.0,410.0,3,62.0,40.0,0,0.0
+ORD1078,CUST106,Pizza Junction,Italian,Kurji,Bailey Road,14.9,515.0,3,52.0,34.0,0,0.0
+ORD1080,CUST119,Sweet Tooth Bakery,Desserts,Kurji,Patna,17.8,528.0,3,53.0,40.0,0,0.0
+ORD1084,CUST120,Momo Express,Tibetan,Rajeev Nagar,Patna,13.5,423.0,3,63.0,33.0,0,0.0
+ORD1083,CUST127,Biryani House,Biryani,Kidwaipuri,Patna,20.7,442.0,3,0.0,50.0,0,0.0
+ORD1082,CUST129,Tandoori Nights,North Indian,Frazer Road,Patna,9.6,358.0,3,0.0,38.0,1,358.0
+ORD1081,CUST104,Curry Leaf Kitchen,South Indian,Kurji,Patna,19.7,372.0,2,56.0,40.0,0,0.0
+ORD1086,CUST129,Spice Route,North Indian,Patliputra Colony,Patna,19.0,249.0,2,0.0,45.0,1,249.0
+ORD1087,CUST127,Wok This Way,Chinese,Ashok Rajpath,Danapur,6.8,167.0,1,17.0,31.0,0,0.0
+ORD1085,CUST123,South Spice,South Indian,Patliputra Colony,Danapur,7.1,1200.0,7,180.0,20.0,0,0.0
+ORD1088,CUST103,South Spice,South Indian,Digha,Danapur,12.2,474.0,3,0.0,35.0,0,0.0
+ORD1089,CUST125,Biryani House,Biryani,Frazer Road,Patna,19.6,268.0,1,40.0,43.0,0,0.0
+ORD1090,CUST103,Curry Leaf Kitchen,South Indian,Kurji,Patna,39.0,120.0,1,18.0,82.0,0,0.0
+ORD1093,CUST129,Wok This Way,Chinese,Frazer Road,Danapur,12.5,245.0,1,0.0,28.0,0,0.0
+ORD1092,CUST125,Biryani House,Biryani,Frazer Road,Patna,7.8,1071.0,5,161.0,23.0,0,0.0
+ORD1091,CUST109,Biryani House,Biryani,Digha,Patna,9.0,218.0,1,44.0,25.0,0,0.0
+ORD1094,CUST118,Biryani House,Biryani,Kankarbagh,Patna,15.2,135.0,2,14.0,37.0,0,0.0
+ORD1095,CUST129,Green Bowl Cafe,Healthy,Ashok Rajpath,Patna,18.1,1039.0,6,0.0,38.0,0,0.0
+ORD1097,CUST126,Momo Express,Tibetan,Rajendra Nagar,Patna,5.0,1377.0,8,138.0,24.0,0,0.0
+ORD1098,CUST125,Momo Express,Tibetan,Frazer Road,Patna,7.2,331.0,2,33.0,18.0,0,0.0
+ORD1099,CUST105,Tandoori Nights,North Indian,Frazer Road,Patna,14.8,888.0,5,0.0,34.0,0,0.0
+ORD1096,CUST101,Green Bowl Cafe,Healthy,Patliputra Colony,Patna,13.1,214.0,2,21.0,36.0,0,0.0
+ORD1101,CUST119,Tandoori Nights,North Indian,Kurji,Patna,14.9,4600.0,12,460.0,37.0,0,0.0
+ORD1100,CUST119,Biryani House,Biryani,Ashok Rajpath,Patna,10.6,354.0,3,53.0,31.0,0,0.0
+ORD1102,CUST120,Biryani House,Biryani,Patliputra Colony,Patna,16.1,376.0,2,0.0,39.0,0,0.0
+ORD1103,CUST105,Spice Route,North Indian,Agam Kuan,Patna,15.9,355.0,2,0.0,35.0,0,0.0
+ORD1104,CUST110,South Spice,South Indian,Frazer Road,Danapur,14.5,454.0,2,0.0,39.0,1,454.0
+ORD1106,CUST129,South Spice,South Indian,Ashok Rajpath,Danapur,17.0,437.0,2,66.0,38.0,0,0.0
+ORD1105,CUST106,South Spice,South Indian,Patliputra Colony,Danapur,16.4,511.0,2,0.0,36.0,0,0.0
+ORD1108,CUST103,Curry Leaf Kitchen,South Indian,Frazer Road,Patna,14.1,270.0,2,40.0,33.0,0,0.0
+ORD1107,CUST113,Momo Express,Tibetan,Digha,Patna,14.0,415.0,2,0.0,29.0,0,0.0
+ORD1111,CUST111,South Spice,South Indian,Ashiana Nagar,Danapur,11.5,263.0,2,26.0,31.0,0,0.0
+ORD1109,CUST129,South Spice,South Indian,Kidwaipuri,Danapur,15.3,383.0,2,0.0,35.0,1,383.0
+ORD1110,CUST120,Green Bowl Cafe,Healthy,Rajendra Nagar,Patna,21.9,834.0,4,0.0,40.0,0,0.0
+ORD1112,CUST101,Pizza Junction,Italian,Kurji,Bailey Road,15.5,461.0,4,92.0,38.0,0,0.0
+ORD1113,CUST104,Curry Leaf Kitchen,South Indian,Frazer Road,Patna,11.9,710.0,3,71.0,32.0,1,639.0
+ORD1114,CUST129,Pizza Junction,Italian,Ashok Rajpath,Bailey Road,12.7,513.0,3,51.0,33.0,0,0.0
+ORD1115,CUST118,Pizza Junction,Italian,Agam Kuan,Bailey Road,17.8,632.0,2,63.0,40.0,0,0.0
+ORD1117,CUST101,Tandoori Nights,North Indian,Danapur Cantt,Patna,7.0,461.0,3,92.0,25.0,0,0.0
+ORD1116,CUST100,Spice Route,North Indian,Frazer Road,Patna,5.1,212.0,2,42.0,20.0,0,0.0
+ORD1119,CUST129,Tandoori Nights,North Indian,Kidwaipuri,Patna,0.8,353.0,2,53.0,18.0,1,300.0
+ORD1118,CUST120,Green Bowl Cafe,Healthy,Frazer Road,Patna,5.5,345.0,3,69.0,24.0,0,0.0

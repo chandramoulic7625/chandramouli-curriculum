@@ -1,0 +1,56 @@
+﻿"Q No","Context","Question","Option A","Option B","Option C","Option D","Answer","Explanation"
+"1","Rohan is moving Lakshmi Aunty's tiffin billing (₹80 per veg tiffin) into Colab. His function shows 1760 for Priya's 22 tiffins, but adding ₹30 delivery crashes with a TypeError.
+
+Code:
+def bill(tiffins, rate=80):
+    print(tiffins * rate)
+
+total = bill(22) + 30   # TypeError","Rohan's bill(22) shows 1760, but bill(22) + 30 for delivery crashes. Best fix?","Change print(...) to return ...","Use str(bill(22)) + 30","Call bill(22) twice","Add print(total) after the call","A","Without return the function gives back None, and None + 30 fails. str() turns None into the text 'None', which still can't be added to 30."
+"2","Rohan's cousin Sneha uses his invoice function to make the WhatsApp message for Priya (22 tiffins at ₹80). It prints with no error, and Aunty almost forwards it.
+
+Code:
+def invoice(name, tiffins, rate):
+    return f""{name}: {tiffins} tiffins @ ₹{rate}""
+
+print(invoice(22, 80, ""Priya""))
+# 22: 80 tiffins @ ₹Priya","Sneha's call printed '22: 80 tiffins @ ₹Priya' with no error. Best habit?","Pass arguments in a careful order","Use keyword arguments: name=, tiffins=, rate=","Rename the parameters to a, b, c","Add a comment listing the order","B","Keyword arguments match by name, so a wrong order can't silently produce a wrong WhatsApp message."
+"3","57 of Aunty's 60 customers take the ₹80 veg tiffin. Only 3, including Mr. Kulkarni, take the ₹120 special thali. Aunty wants one billing function for everyone.","57 of Aunty's 60 customers pay ₹80; only 3 pay ₹120. Best design for ONE billing function?","Two functions: veg_bill() and thali_bill()","Default rate=80; pass rate=120 for thali","Default rate=120; pass rate=80 for others","Type the rate in every call","B","The default should match the common case, so 57 calls stay short. Two functions duplicate logic."
+"4","Rohan's billing function works out the 10% loyalty discount inside it. Aunty asks him to write the discount amount in her register. He types print(discount) in a new cell and gets NameError.","Aunty wants the discount in her register. print(discount) outside the function gives NameError. Best advice?","Restart the Colab runtime","Return discount and store it in a variable","Rename discount to something unique","Type discount = 176.0 outside","B","discount is local and vanishes when the function returns. Only return gets a value out. Hard-coding 176.0 is wrong for every other customer."
+"5","Rohan builds a Customer class, the blank page of Aunty's register, and adds Priya's 22 tiffins for the month.
+
+Code:
+class Customer:
+    def __init__(self, name, area):
+        self.name = name
+        self.area = area
+        self.tiffins = 0
+
+    def add_tiffins(self, count):
+        self.tiffins = self.tiffins + count
+
+priya = Customer(""Priya"", ""Hinjewadi"")
+arjun = Customer(""Arjun"", ""Kothrud"")
+priya.add_tiffins(22)","Rohan ran priya.add_tiffins(22). What is arjun.tiffins now?","22, same Customer class","0, each instance has its own data","22, both take the veg tiffin","Depends on who was added first","B","The class is the blank register page. Each instance is its own filled-in page: priya.tiffins is 22, arjun.tiffins is 0."
+"6","During Navratri, Aunty sells a vrat thali for ₹100. Rohan writes a function for it while the regular rate stays ₹80.
+
+Code:
+rate = 80
+
+def navratri_special():
+    rate = 100
+    return rate
+
+navratri_special()
+print(rate)","Navratri special: what does the last line print?","100","80","180","NameError","B","The rate inside the function is a new local variable. The outside rate stays 80, so Navratri pricing doesn't change everyone's bill."
+"7","Aunty now charges delivery at ₹10 per km. In the rain she pays the delivery boy ₹15 per km. Both calls are for a 3 km delivery.
+
+Code:
+def delivery(km, per_km=10):
+    return km * per_km
+
+print(delivery(3))
+print(delivery(per_km=15, km=3))","Delivery is ₹10/km, ₹15/km in the rain. What do the two lines print?","30 and 45","30 and 30","13 and 18","Error: keywords in the wrong order","A","delivery(3) uses the default 10 → 30. Keyword arguments can be in any order → 3 × 15 = 45."
+"9","A new customer, Rohit from Baner, joins Ghar Ka Khana. Rohan adds him to the register in Colab.
+
+Code:
+rohit = Customer(""Rohit"", ""Baner"")","New customer: rohit = Customer(""Rohit"", ""Baner""). Which is correct?","Customer is the class; rohit is the instance","rohit is the class; Customer is the instance","Both are classes","Both are instances","A","Customer is the blueprint (blank register page); rohit is one object made from it."

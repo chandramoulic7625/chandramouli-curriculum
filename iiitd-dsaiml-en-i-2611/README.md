@@ -12,3 +12,14 @@ Each session folder also has `Mentimeter/mentimeter_questions.csv`: 10 real-life
 | Module 2 | Masterclass 1 - Where LLMs Work and Fail | 2026-12-03 |
 | Module 2 | Academic session 7 - Functions, Reusable Code and Reading Classes | 2026-12-08 |
 | Module 2 | Academic session 8 - Lists and String Handling | 2026-12-10 |
+| Module 2 | Academic session 9 - Dictionaries, JSON, Tuples and Sets | 2026-12-15 |
+| Module 2 | Academic session 10 - NumPy Arrays and Vectorisation | 2026-12-17 |
+
+### Extra resources
+
+| Session | Folder | Files |
+|---|---|---|
+| Academic session 7 - Functions, Reusable Code and Reading Classes | `In Class Practice/` | `in_class_practice_pack.md` |
+| Academic session 7 - Functions, Reusable Code and Reading Classes | `Mentimeter/` | `quiz_functions_2026-12-08.csv` and `mentimeter_quiz_functions_2026-12-08.docx` (a second quiz set, alongside `mentimeter_questions.csv`), 6 code images in `Mentimeter/images/` |
+
+Academic sessions 9 and 10 do not have a Mentimeter file yet.

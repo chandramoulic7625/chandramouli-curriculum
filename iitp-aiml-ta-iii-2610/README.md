@@ -8,3 +8,8 @@ Layout: `Module N/<Session title as per calendar>/` with `Lecture Script/instruc
 | Module 1: Foundations of Data | IM Session 16 - ML Workflow, Framing & Baselines | 2026-12-03 | `data/zomato_style_orders.csv` |
 | Module 2: Classical ML | IM Session 17 - Data Preparation for ML | 2026-12-08 | `data/patna_orders_ml.csv` |
 | Module 2: Classical ML | IM Session 18 - Feature Engineering & Class Imbalance | 2026-12-10 | `data/patna_orders_ml.csv` |
+| Module 2: Classical ML | IM Session 19 - Linear Regression, Metrics & Regularization | 2026-12-15 | `data/patna_delivery_times.csv`, 4 images in `images/` |
+| Module 2: Classical ML | IM Session 20 - Logistic Regression & Classification Metrics | 2026-12-17 | `data/patna_orders_full.csv`, 3 images in `images/` |
+| Module 2: Classical ML | Masterclass - The Mathematics Behind Learning - Lines, Curves & Errors | 2026-12-18 | `data/patna_delivery_times.csv`, 2 images in `images/` |
+| Module 2: Classical ML | IM Session 21 - Decision Trees & Random Forests | 2026-12-22 | `data/patna_orders_full.csv`, 4 images in `images/` |
+| Module 2: Classical ML | IM Session 22 - Cross-Validation & Final Model Selection | 2026-12-24 | `data/patna_orders_full.csv`, 3 images in `images/` |
