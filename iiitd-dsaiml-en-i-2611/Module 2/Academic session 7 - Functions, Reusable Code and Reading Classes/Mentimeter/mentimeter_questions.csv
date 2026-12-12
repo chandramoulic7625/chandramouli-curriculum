@@ -3,37 +3,37 @@
     return p * r * t / 100
 
 print(interest(20000, 5, 2))
-What prints?",Fixed deposit interest,Fixed deposit interest: the money a bank pays you for keeping a deposit with it.,2000.0,2000,200.0,None,A,20000 × 5 × 2 / 100 = 2000.0. The / makes it a float.,def and return,PY-019,30
+What prints?",Fixed deposit interest,Fixed deposit interest: the money a bank pays you for keeping a deposit with it.,2000.0,2000,200.0,None,A,20000 × 5 × 2 / 100 = 2000.0. The / makes it a float.,def and return,PY-019,60
 2,Banks,Select answer (Quiz),"def bank_charge(amount):
     print(amount * 0.01)
 
 fee = bank_charge(5000)
 print(fee)
-What is the value of fee?",Transaction fee,Transaction fee: a small charge for processing a payment.,50.0,None,5000,Error,B,"The function prints but doesn't return anything, so fee is None. Use return to send a value back.",return vs print,PY-019,45
+What is the value of fee?",Transaction fee,Transaction fee: a small charge for processing a payment.,50.0,None,5000,Error,B,"The function prints but doesn't return anything, so fee is None. Use return to send a value back.",return vs print,PY-019,60
 3,Finance / Loans,Select answer (Quiz),"def emi_plan(amount, months, rate): ...
-Which call is invalid?",Loan plan,"Loan plan: the amount, the number of months and the interest rate of a loan.","emi_plan(200000, 24, 9)","emi_plan(months=24, amount=200000, rate=9)","emi_plan(200000, rate=9, months=24)","emi_plan(amount=200000, 24, 9)",D,A positional argument can't come after a keyword argument. That's a SyntaxError.,Positional and keyword arguments,PY-020,45
+Which call is invalid?",Loan plan,"Loan plan: the amount, the number of months and the interest rate of a loan.","emi_plan(200000, 24, 9)","emi_plan(months=24, amount=200000, rate=9)","emi_plan(200000, rate=9, months=24)","emi_plan(amount=200000, 24, 9)",D,A positional argument can't come after a keyword argument. That's a SyntaxError.,Positional and keyword arguments,PY-020,60
 4,Finance / Loans,Select answer (Quiz),"def late_fee(days, per_day=50):
     return days * per_day
 
 print(late_fee(4))
-What prints?",Late payment fee; Due date,Late payment fee: a charge for paying after the due date. Due date: the last day to pay without a fine.,200,400,4,Error,A,"per_day isn't passed, so the default of 50 is used: 4 × 50 = 200.",Default parameters,PY-021,30
+What prints?",Late payment fee; Due date,Late payment fee: a charge for paying after the due date. Due date: the last day to pay without a fine.,200,400,4,Error,A,"per_day isn't passed, so the default of 50 is used: 4 × 50 = 200.",Default parameters,PY-021,60
 5,Stores / Sales,Select answer (Quiz),"def final_price(mrp, discount=10):
     return mrp - mrp * discount / 100
 
 print(final_price(1000, discount=40))
-What prints?",MRP,MRP (Maximum Retail Price): the highest price printed on a product.,900.0,600.0,960.0,Error,B,The keyword argument 40 replaces the default of 10: 1000 − 400 = 600.0.,Default parameters,PY-021,30
+What prints?",MRP,MRP (Maximum Retail Price): the highest price printed on a product.,900.0,600.0,960.0,Error,B,The keyword argument 40 replaces the default of 10: 1000 − 400 = 600.0.,Default parameters,PY-021,60
 6,Stores / Sales,Select answer (Quiz),"def apply_gst(price):
     gst = price * 0.18
     return price + gst
 
 apply_gst(100)
 print(gst)
-What happens on print(gst)?",GST,GST (Goods and Services Tax): a tax added to the price of goods.,Prints 18.0,Prints 118.0,NameError,Prints 0,C,"gst was created inside the function, so it doesn't exist outside it.",Variable scope,PY-022,30
+What happens on print(gst)?",GST,GST (Goods and Services Tax): a tax added to the price of goods.,Prints 18.0,Prints 118.0,NameError,Prints 0,C,"gst was created inside the function, so it doesn't exist outside it.",Variable scope,PY-022,60
 7,Buying Vehicle / Mileage,Select answer (Quiz),"def mileage(km, litres):
     return km / litres
 
 print(mileage(540, 12))
-What prints?",kmpl,kmpl: kilometres per litre.,45.0,45,0.022,Error,A,"540 / 12 = 45.0, returned to the caller.",def and return,PY-019,30
+What prints?",kmpl,kmpl: kilometres per litre.,45.0,45,0.022,Error,A,"540 / 12 = 45.0, returned to the caller.",def and return,PY-019,60
 8,Buying Vehicle / Mileage,Select answer (Quiz),"class Bike:
     def __init__(self, model, cc):
         self.model = model
@@ -41,16 +41,16 @@ What prints?",kmpl,kmpl: kilometres per litre.,45.0,45,0.022,Error,A,"540 / 12 =
 
 b1 = Bike('Street 150', 150)
 b2 = Bike('Tour 350', 350)
-Which one is the blueprint?",CC,CC (cubic capacity): engine size.,Bike,b1,b2,150,A,Bike is the class (the blueprint). b1 and b2 are instances made from it.,Class vs instance,PYOOP-002,30
+Which one is the blueprint?",CC,CC (cubic capacity): engine size.,Bike,b1,b2,150,A,Bike is the class (the blueprint). b1 and b2 are instances made from it.,Class vs instance,PYOOP-002,60
 9,Shopping,Select answer (Quiz),"def order_summary(item, qty, price):
     return f'{qty} x {item} = {qty * price}'
 
 order_summary(price=99, item='socks', qty=3)
-What does it return?",Order summary; Quantity,Order summary: the recap of what you are buying. Quantity: how many.,'3 x socks = 297','99 x socks = 297','socks x 3 = 297',Error,A,"Keyword arguments match by name, so the order you write them in doesn't matter.",Keyword arguments,PY-020,30
+What does it return?",Order summary; Quantity,Order summary: the recap of what you are buying. Quantity: how many.,'3 x socks = 297','99 x socks = 297','socks x 3 = 297',Error,A,"Keyword arguments match by name, so the order you write them in doesn't matter.",Keyword arguments,PY-020,60
 10,Phones,Select answer (Quiz),"class Phone:
     def __init__(self, model, battery):
         self.model = model
         self.battery = battery
 
 p = Phone('Nova', 5000)
-What is p?",Battery (mAh),mAh: battery capacity.,A class,An instance (object) of Phone,A function,A module,B,Calling the class creates an object from the blueprint.,Class vs instance,PYOOP-002,30
+What is p?",Battery (mAh),mAh: battery capacity.,A class,An instance (object) of Phone,A function,A module,B,Calling the class creates an object from the blueprint.,Class vs instance,PYOOP-002,60

@@ -6,12 +6,12 @@ for t in transactions:
     if t > 0:
         count += 1
 print(count)
-What prints?",Deposit; Withdrawal,Deposit: money put into your account. Withdrawal: money taken out.,2,4,1,0,A,The loop checks each transaction. Only 500 and 1000 are greater than 0.,for loop with if,—,30
+What prints?",Deposit; Withdrawal,Deposit: money put into your account. Withdrawal: money taken out.,2,4,1,0,A,The loop checks each transaction. Only 500 and 1000 are greater than 0.,for loop with if,—,60
 2,Banks,Select answer (Quiz),"balance = 1000
 for t in [500, -200, -300]:
     balance += t
     print(balance)
-What is the second line printed?",Running balance,Running balance: your balance after each transaction.,1500,1300,1000,800,B,"Trace it: 1000 + 500 = 1500, then 1500 − 200 = 1300, then 1300 − 300 = 1000.",Tracing a variable,—,45
+What is the second line printed?",Running balance,Running balance: your balance after each transaction.,1500,1300,1000,800,B,"Trace it: 1000 + 500 = 1500, then 1500 − 200 = 1300, then 1300 − 300 = 1000.",Tracing a variable,—,60
 3,Finance / Loans,Select answer (Quiz),"loan = 10000
 emi = 3000
 months = 0
@@ -19,18 +19,18 @@ while loan > 0:
     loan -= emi
     months += 1
 print(months)
-What prints?",Outstanding loan,Outstanding loan: the amount still left to repay.,3,4,10,The loop never stops,B,"loan goes 7000, 4000, 1000, −2000. The loop stops after the 4th payment.",while loop termination,—,45
+What prints?",Outstanding loan,Outstanding loan: the amount still left to repay.,3,4,10,The loop never stops,B,"loan goes 7000, 4000, 1000, −2000. The loop stops after the 4th payment.",while loop termination,—,60
 4,Finance / Loans,Select answer (Quiz),"loan = 10000
 while loan > 0:
     print('Pay EMI')
-Why does this loop never stop?",EMI,EMI: the fixed monthly loan payment.,print is slow,"loan never changes, so loan > 0 stays True",while loops can't use >,10000 is too big,B,"Nothing inside the loop moves loan toward the exit condition, so the loop runs forever.",Non-terminating loop,—,30
+Why does this loop never stop?",EMI,EMI: the fixed monthly loan payment.,print is slow,"loan never changes, so loan > 0 stays True",while loops can't use >,10000 is too big,B,"Nothing inside the loop moves loan toward the exit condition, so the loop runs forever.",Non-terminating loop,—,60
 5,Stores / Sales,Select answer (Quiz),"stock = [5, 3, 0, 7]
 for s in stock:
     if s == 0:
         print('Out of stock')
         break
     print(s)
-How many numbers are printed before the loop stops?",Out of stock; Inventory,Out of stock: none left to sell. Inventory: all the stock a store holds.,2,3,4,0,A,"It prints 5 and 3. At 0 it prints 'Out of stock' and break exits, so 7 is never reached.",break,—,45
+How many numbers are printed before the loop stops?",Out of stock; Inventory,Out of stock: none left to sell. Inventory: all the stock a store holds.,2,3,4,0,A,"It prints 5 and 3. At 0 it prints 'Out of stock' and break exits, so 7 is never reached.",break,—,60
 6,Stores / Sales,Select answer (Quiz),"A price of 0 means a free sample.
 prices = [999, 0, 450, 0, 1200]
 total = 0
@@ -38,7 +38,7 @@ for p in prices:
     if p == 0:
         continue
     total += p
-What is total?",Free sample,Free sample: a product given free to try.,2649,0,999,1449,A,continue skips only the free items: 999 + 450 + 1200 = 2649.,continue,—,45
+What is total?",Free sample,Free sample: a product given free to try.,2649,0,999,1449,A,continue skips only the free items: 999 + 450 + 1200 = 2649.,continue,—,60
 7,Buying Vehicle / Mileage,Select answer (Quiz),"These are fuel gauge readings in litres.
 readings = [12, 8, 3]
 for f in readings:
@@ -48,7 +48,7 @@ for f in readings:
         print('Refuel soon')
     else:
         print('OK')
-What is the second line printed?",Fuel gauge; Reserve,Fuel gauge: the meter showing fuel left. Reserve: the last bit of fuel kept for emergencies.,OK,Refuel soon,Refuel now,Nothing,B,"For 8, the condition 8 < 5 is False and 8 < 10 is True, so it prints 'Refuel soon'.",Predicting the branch,—,45
+What is the second line printed?",Fuel gauge; Reserve,Fuel gauge: the meter showing fuel left. Reserve: the last bit of fuel kept for emergencies.,OK,Refuel soon,Refuel now,Nothing,B,"For 8, the condition 8 < 5 is False and 8 < 10 is True, so it prints 'Refuel soon'.",Predicting the branch,—,60
 8,Buying Vehicle / Mileage,Select answer (Quiz),"These are service log readings in km. -1 marks the end.
 readings = [1200, 2500, -1, 4000]
 i = 0
@@ -56,7 +56,7 @@ total = 0
 while readings[i] != -1:
     total += readings[i]
     i += 1
-What is total?",Odometer; Service log,Odometer: the meter showing the total km a vehicle has run. Service log: the record of servicing.,3700,7700,3699,The loop never stops,A,"The loop stops at the -1 sentinel, so it adds 1200 + 2500 = 3700.",while with sentinel,—,45
+What is total?",Odometer; Service log,Odometer: the meter showing the total km a vehicle has run. Service log: the record of servicing.,3700,7700,3699,The loop never stops,A,"The loop stops at the -1 sentinel, so it adds 1200 + 2500 = 3700.",while with sentinel,—,60
 9,Shopping,Select answer (Quiz),"budget = 3000
 cart = [1200, 900, 1500, 400]
 spent = 0
@@ -64,10 +64,10 @@ for item in cart:
     if spent + item > budget:
         break
     spent += item
-What is spent?",Budget cap,Budget cap: the maximum you are allowed to spend.,2100,3600,4000,3000,A,"1200 + 900 = 2100. Adding 1500 would exceed 3000, so break stops the loop.",break,—,45
+What is spent?",Budget cap,Budget cap: the maximum you are allowed to spend.,2100,3600,4000,3000,A,"1200 + 900 = 2100. Adding 1500 would exceed 3000, so break stops the loop.",break,—,60
 10,Phones,Select answer (Quiz),"This is daily screen time in hours.
 daily = [3, 5, 2]
 total = 0
 for h in daily:
     total = total + h
-What is total after the 2nd iteration?",Screen time,Screen time: the hours spent on your phone each day.,5,8,10,3,B,"Trace it: 0 + 3 = 3, then 3 + 5 = 8.",Tracing a variable,—,30
+What is total after the 2nd iteration?",Screen time,Screen time: the hours spent on your phone each day.,5,8,10,3,B,"Trace it: 0 + 3 = 3, then 3 + 5 = 8.",Tracing a variable,—,60
