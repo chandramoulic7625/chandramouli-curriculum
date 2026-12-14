@@ -1,0 +1,45 @@
+﻿Q No,Life Area,Question Type,Question,New Words,Word Meanings,Option A,Option B,Option C,Option D,Correct Answer,Explanation,Concept Applied,LO_ID,Timer (sec)
+1,Banks,Select answer (Quiz),"A bank app stores each account balance under its account number.
+accounts = {""SB101"": 12000, ""SB102"": 4500}
+print(accounts[""SB102""])
+What prints?",Account number; Balance,Account number: the unique number that identifies a bank account. Balance: the money in an account right now.,SB102,12000,1,4500,D,"The key ""SB102"" goes straight to its value, 4500. No loop is needed.",Dictionary lookup by key,PYDS-021,60
+2,E-commerce,Select answer (Quiz),"During Flipkart Big Billion Days, a seller keeps deal prices in a dictionary. A buyer searches for a tripod.
+deals = {""earbuds"": 1499, ""charger"": 799}
+print(deals[""tripod""])
+What happens?",Big Billion Days; Tripod,Big Billion Days: Flipkart's yearly festive sale. Tripod: a three-legged stand for a phone or camera.,Prints tripod,Prints None,KeyError,Prints 0,C,"""tripod"" is not a key, so square brackets raise a KeyError. deals.get(""tripod"", ""Not on sale"") would be safe.",Missing key with square brackets,PYDS-021,60
+3,Banks,Select answer (Quiz),"A bank app shows the daily limit for each card. The customer has no forex card.
+limits = {""debit"": 25000, ""credit"": 80000}
+print(limits.get(""forex"", ""No card""))
+What prints?",Daily limit; Forex card,Daily limit: the most you can spend or withdraw in one day. Forex card: a card loaded with foreign money for travel.,None,80000,KeyError,No card,D,"""forex"" is missing, so get returns the fallback ""No card"" instead of crashing.",Safe lookup with get,PYDS-024,60
+4,Shopping,Select answer (Quiz),"A Croma store keeps its stock in a dictionary. All the fridges are sold out.
+stock = {""TV"": 4, ""Fridge"": 0}
+print(""Fridge"" in stock)
+What prints?",Stock; Sold out,Stock: the items a shop has ready to sell. Sold out: none left to buy.,KeyError,0,False,True,D,"in checks keys. ""Fridge"" is a key, so the answer is True, even though its value is 0.",in checks dictionary keys,PYDS-012,60
+5,Sports,Select answer (Quiz),"A cricket scorer stores the runs made by each batter.
+runs = {""Arjun"": 45, ""Kabir"": 82}
+print(82 in runs)
+What prints?",Scorer; Batter,Scorer: the person who records the score in a match. Batter: the player who hits the ball to make runs.,False,True,Kabir,KeyError,A,"82 is a value, not a key, and in checks only keys. 82 in runs.values() would give True.","in checks keys, not values",PYDS-012,60
+6,Games (esports),Select answer (Quiz),"A BGMI team stores each player as a tuple: name, tier and kills.
+player = (""Rex"", ""Crown"", 12)
+name, tier, kills = player
+print(tier, kills)
+What prints?",Tier; Kills,Tier: a player's rank level in a game. Kills: the number of opponents a player has knocked out.,Rex 12,"('Crown', 12)",Crown 12,Rex Crown,C,"Unpacking follows the order: name is ""Rex"", tier is ""Crown"" and kills is 12.",Tuple unpacking,PYDS-019,60
+7,College,Select answer (Quiz),"A college stores a student's name, branch and CGPA in one tuple.
+student = (""Meena"", ""CSE"", 8.4)
+name, branch = student
+What happens when this runs?",Branch; CGPA,"Branch: a student's main subject area, such as CSE (computer science). CGPA: the average grade across all semesters.","branch becomes ('CSE', 8.4)",It crashes with a ValueError,The CGPA is joined to the name,name and branch get the first two values,B,"The tuple has 3 values but there are only 2 names. The counts must match, so Python raises a ValueError.",Tuple unpacking: counts must match,PYDS-019,60
+8,Movies,Select answer (Quiz),"A cinema app saved some seat bookings twice by mistake.
+seats = [""A1"", ""A2"", ""A1"", ""B5"", ""A2""]
+print(len(set(seats)))
+What prints?",Booking; Duplicate,Booking: reserving a seat in advance. Duplicate: an extra copy of the same thing.,2,1,3,5,C,"A set keeps each value once. A1, A2 and B5 are left, so the length is 3.",Set removes duplicates,PYDS-031,60
+9,E-commerce,Select answer (Quiz),"Amazon's server sends an order as JSON. No coupon was used.
+import json
+text = '{""item"": ""Kurta"", ""price"": 899, ""coupon"": null}'
+order = json.loads(text)
+print(order[""coupon""])
+What prints?",Server; Coupon,Server: the computer that sends data to your app. Coupon: a code that gives a discount.,None,0,null,False,A,json.loads turns JSON null into Python's None.,JSON null becomes None,API-014,60
+10,Phones (usage monitoring),Select answer (Quiz),"A phone sends your daily Instagram minutes as JSON.
+import json
+text = '{""app"": ""Instagram"", ""minutes"": [35, 50, 20]}'
+data = json.loads(text)
+What Python type is data[""minutes""]?",Screen time; JSON,Screen time: how long you use your phone or an app. JSON: a text format that apps use to share data.,str,list,dict,tuple,B,"A JSON array, written in square brackets, becomes a Python list.",JSON array becomes a list,API-014,60

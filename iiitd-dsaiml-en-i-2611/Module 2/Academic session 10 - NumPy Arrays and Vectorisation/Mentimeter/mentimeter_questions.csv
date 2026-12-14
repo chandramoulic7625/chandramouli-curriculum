@@ -1,0 +1,46 @@
+﻿Q No,Life Area,Question Type,Question,New Words,Word Meanings,Option A,Option B,Option C,Option D,Correct Answer,Explanation,Concept Applied,LO_ID,Timer (sec)
+1,Schooling,Select answer (Quiz),"A teacher wants to store three marks in a NumPy array. The notebook starts with:
+import numpy as np
+Which line builds the array?",Marks; Notebook,Marks: the points a student scores in a test. Notebook: a Colab file where you write and run code.,"np.array([45, 38, 50])","np([45, 38, 50])","numpy.array([45, 38, 50])","array([45, 38, 50])",A,"np is the name given to NumPy in this import, so the function is called as np.array().",Import with an alias,PYOOP-029,45
+2,Crafts,Select answer (Quiz),"A diya seller imports only one function from NumPy, then adds up prices.
+from numpy import array as arr
+prices = np.array([20, 35, 50])
+What happens on the second line?",Diya; Seller,"Diya: a small clay oil lamp, often lit at Diwali. Seller: a person who sells things.",ImportError,NameError,It builds a list,It builds the array,B,"This import creates only the name arr. np was never defined, so Python raises a NameError. Use arr([20, 35, 50]).",from-import with an alias,PYOOP-029,60
+3,Movies,Select answer (Quiz),"Each row is one cinema. The two numbers are tickets sold for its morning and evening shows.
+tickets = np.array([[120, 95], [80, 60], [150, 110]])
+print(tickets.shape)
+What prints?",Row; Show,"Row: one line of a table, going across. Show: one screening of a film.","(3, 2)","(3,)","(6,)","(2, 3)",A,"There are 3 inner lists (rows) with 2 values each (columns), so the shape is (3, 2).",Array from a nested list,NP-001,60
+4,Phones (usage monitoring),Select answer (Quiz),"A phone records screen time in minutes from Monday to Sunday.
+week = np.array([90, 120, 60, 150, 45, 200, 180])
+print(week[::2])
+What prints?",Screen time; Record,Screen time: how long you use your phone. Record: save information for later.,[ 60 150  45 200 180],[ 90  60  45 180],[120 150 200],[ 90 120],B,"A step of 2 from the start picks positions 0, 2, 4 and 6: 90, 60, 45 and 180.",Slicing with a step,NP-010,60
+5,Banks,Select answer (Quiz),"A bank takes a ₹200 debit card fee from every account. balances is a NumPy array.
+new = []
+for b in balances:
+    new.append(b - 200)
+Which line gives the same values without a loop?",Debit card; Annual fee,Debit card: a card that pays directly from your bank account. Annual fee: a charge you pay once a year.,balances[0] - 200,balances.append(-200),balances - 200,sum(balances) - 200,C,balances - 200 subtracts 200 from every element at once. This is a vectorised expression.,Loop to vectorised code,NP-007,60
+6,Shopping,Select answer (Quiz),"DMart gives 10% off on three items.
+prices = np.array([100, 250, 400])
+print(prices * 0.9)
+What prints?",10% off; MRP,"10% off: you pay 90% of the price. MRP: the highest price a shop can charge, printed on the pack.",[ 90. 250. 400.],Error: a loop is needed,[ 90. 225. 360.],675.0,C,"The array multiplies every element by 0.9, so all three prices drop by 10%.",Vectorised arithmetic,NP-007,60
+7,E-commerce,Select answer (Quiz),"An Amazon Great Indian Festival cart has three items.
+qty = np.array([2, 1, 3])
+price = np.array([499, 1299, 150])
+print(qty * price)
+What prints?",Great Indian Festival; Cart,Great Indian Festival: Amazon's yearly festive sale. Cart: the items you have picked to buy.,[ 499 1299  150],[ 998 1299  450],2747,[ 501 1300  153],B,"Arrays of the same shape multiply position by position: 2×499, 1×1299 and 3×150. Adding them up would need a separate step.",Elementwise multiplication,NP-008,60
+8,Sports,Select answer (Quiz),"A kabaddi scoreboard stores the points of two teams for each half.
+half1 = np.array([14, 18])
+half2 = np.array([11, 16])
+print(half1 + half2)
+What prints?",Half; Scoreboard,Half: one of the two equal parts of a match. Scoreboard: a display that shows the score.,[14 18 11 16],59,[32 27],[25 34],D,+ adds arrays position by position: 14 + 11 = 25 and 18 + 16 = 34. It does not join them like lists.,Elementwise addition,NP-008,60
+9,Buying Vehicle / Mileage,Select answer (Quiz),"fuel holds litres used by 4 bikes over 3 months. extra holds one value for each month.
+fuel = np.ones((4, 3))
+extra = np.array([2, 1, 3])
+total = fuel + extra
+What is total.shape?",Litre; Mileage,Litre: the unit used to measure petrol. Mileage: how far a vehicle goes on one litre of fuel.,"(4, 3)","(3,)","(4, 6)",Error: shapes do not match,A,"Shapes are compared from the last dimension. 3 matches 3, so extra is applied to all 4 rows and the shape stays (4, 3).",Broadcasting: shapes that fit,NP-018,60
+10,Finance / Loans,Select answer (Quiz),"emi holds payments for 2 loans over 3 months. late_fee has one value for each loan.
+emi = np.array([[5000, 5000, 5000],
+                [8000, 8000, 8000]])
+late_fee = np.array([100, 200])
+print(emi + late_fee)
+What happens?",EMI; Late fee,EMI: the fixed amount you pay every month for a loan. Late fee: an extra charge for paying after the due date.,Only the first row changes,₹100 and ₹200 are added to the first two months,₹100 is added to row 1 and ₹200 to row 2,ValueError: the shapes do not fit,D,"The shapes are (2, 3) and (2,). The last dimensions are 3 and 2. They do not match and neither is 1, so NumPy raises a ValueError.",Broadcasting: shapes that do not fit,NP-018,60

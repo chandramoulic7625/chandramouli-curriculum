@@ -14,6 +14,8 @@ Each session folder also has `Mentimeter/mentimeter_questions.csv`: 10 real-life
 | Module 2 | Academic session 8 - Lists and String Handling | 2026-12-10 |
 | Module 2 | Academic session 9 - Dictionaries, JSON, Tuples and Sets | 2026-12-15 |
 | Module 2 | Academic session 10 - NumPy Arrays and Vectorisation | 2026-12-17 |
+| Module 2 | Revision Session 1 (covers Academic sessions 5 to 10, before Evaluation I) | 2026-12-22 |
+| Module 2 | Academic session 11 - Pandas: Loading and Cleaning Data | 2026-12-29 |
 
 ### Extra resources
 
@@ -21,5 +23,3 @@ Each session folder also has `Mentimeter/mentimeter_questions.csv`: 10 real-life
 |---|---|---|
 | Academic session 7 - Functions, Reusable Code and Reading Classes | `In Class Practice/` | `in_class_practice_pack.md` |
 | Academic session 7 - Functions, Reusable Code and Reading Classes | `Mentimeter/` | `quiz_functions_2026-12-08.csv` and `mentimeter_quiz_functions_2026-12-08.docx` (a second quiz set, alongside `mentimeter_questions.csv`), 6 code images in `Mentimeter/images/` |
-
-Academic sessions 9 and 10 do not have a Mentimeter file yet.

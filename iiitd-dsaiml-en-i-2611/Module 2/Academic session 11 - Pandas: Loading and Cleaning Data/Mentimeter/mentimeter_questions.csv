@@ -1,0 +1,40 @@
+﻿Q No,Life Area,Question Type,Question,New Words,Word Meanings,Option A,Option B,Option C,Option D,Correct Answer,Explanation,Concept Applied,LO_ID,Timer (sec)
+1,Stores / Sales,Select answer (Quiz),"A DMart sales file has 50 rows and 6 columns, separated by semicolons (;).
+df = pd.read_csv(""dmart.csv"")
+print(df.shape)
+What prints?",Sales file; Separator,Sales file: a list of everything a shop sold. Separator: the character between two values in a file.,Error: wrong separator,"(6, 50)","(50, 6)","(50, 1)",D,"read_csv looks for commas. It finds none, so each line becomes one wide column, with no error. Use sep="";"".",Stating the separator,PD-001,60
+2,Banks,Select answer (Quiz),"A bank file has 100 rows and 3 columns: account_no, name and balance.
+df = pd.read_csv(""accounts.csv"", index_col=""account_no"")
+print(df.shape)
+What prints?",Account number; Balance,Account number: the unique number that identifies a bank account. Balance: the money in an account right now.,"(99, 3)","(100, 2)","(100, 3)","(2, 100)",B,"account_no becomes the row label (index), so it is no longer counted as a column. name and balance are left.",Setting the index column,PD-001,60
+3,Phones (usage monitoring),Select answer (Quiz),"You load a file of daily screen time into df. You want to check whether the minutes column is stored as a number or as text.
+Which line tells you?",Screen time; Column type,"Screen time: how long you use your phone. Column type: the kind of data a column holds, such as text or numbers.",df.dtypes,len(df),df.shape,df.columns,A,"dtypes lists the type of every column. shape gives the size, columns gives the names and len gives the row count.",Inspecting column types,PD-005,45
+4,Sports,Select answer (Quiz),"A kabaddi coach wants the number of raiders with 10 points or more.
+df = pd.DataFrame({""raider"": [""Ajay"", ""Rohit"", ""Sunil"", ""Vikas""],
+                   ""points"": [12, 7, 10, 4]})
+print(len(df[df[""points""] >= 10]))
+What prints?",Raider; Raid,Raider: the kabaddi player who enters the other team's side to score. Raid: one attempt to score.,1,22,2,4,C,">= 10 includes 10 itself, so Ajay (12) and Sunil (10) are kept. len counts 2 rows.",Filtering with a boolean mask,PD-008,60
+5,E-commerce,Select answer (Quiz),"df holds Amazon orders. You want a table with only the delivered ones.
+Which line gives you that table?",Order status; Delivered,Order status: where your order is now. Delivered: the order has reached the customer.,"df[df[""status""] = ""Delivered""]","df[""status""] == ""Delivered""","df[""Delivered""]","df[df[""status""] == ""Delivered""]",D,"The comparison with == builds a True/False mask, and df[...] keeps the True rows. Without df[...] you only get the mask.",Filtering with a boolean mask,PD-008,45
+6,College,Select answer (Quiz),"A college fee column is stored as text. One student's fee was waived.
+fees = pd.Series([""45000"", ""52000"", ""waived""])
+print(fees.astype(float))
+What happens?",Waived; Scholarship,Waived: you don't have to pay it. Scholarship: money given to a student to help pay for study.,waived becomes 0.0,waived becomes NaN,It stops with a ValueError,All three stay as text,C,"astype(float) is strict: one value it cannot convert stops everything. pd.to_numeric with errors=""coerce"" would give NaN instead.",astype on text that isn't a number,PD-023,60
+7,Shopping,Select answer (Quiz),"Croma's delivery table stores PIN codes such as 560001 as numbers. A PIN code is a label, so nobody should add or average it.
+Which line stores it as a label?",PIN code; Delivery area,PIN code: the 6-digit number for a postal area in India. Delivery area: the places a shop can deliver to.,"df[""pin""].astype(""string"")","df[""pin""].sum()","df[""pin""].astype(float)","pd.to_numeric(df[""pin""])",A,"Codes and IDs are labels made of digits, so they suit the string type. The other options treat the PIN code as an amount.",Choosing a column type,PD-023,45
+8,Movies,Select answer (Quiz),"A movie site stores ratings as text. One film has no rating yet.
+r = pd.Series([""8.1"", ""not rated"", ""7.4""])
+r = pd.to_numeric(r, errors=""coerce"")
+print(r.isna().sum())
+What prints?",Rating; Review,Rating: a score people give a film. Review: a short opinion about a film.,ValueError,1,2,0,B,"errors=""coerce"" turns ""not rated"" into NaN, a missing value. isna().sum() counts that 1 gap.",Converting text to numbers,PD-023,60
+9,Finance / Loans,Select answer (Quiz),"A lender checks 5 loan applications. Two have no income and one has no email.
+df = pd.DataFrame({
+    ""income"": [40000, None, 52000, None, 61000],
+    ""email"": [None, ""b@x.in"", ""c@x.in"", ""d@x.in"", ""e@x.in""]})
+print(len(df), len(df.dropna(subset=[""income""])))
+What prints?",Lender; Income,Lender: a bank or company that gives loans. Income: the money a person earns.,5 3,3 5,5 2,5 5,A,"subset=[""income""] checks only that column, so 2 rows are lost and 3 are left. Plain dropna() would leave only 2.",Dropping rows and reporting the loss,ETL-007,60
+10,Games (esports),Select answer (Quiz),"A Free Fire MAX scoreboard has a column called plyr. You want to call it player.
+df = pd.DataFrame({""plyr"": [""Rex"", ""Zed""], ""kills"": [9, 6]})
+df.rename(columns={""plyr"": ""player""})
+print(list(df.columns))
+What prints?",Scoreboard; Kills,Scoreboard: a list that shows every player's score. Kills: the number of opponents a player has knocked out.,"['player', 'kills']","['plyr', 'kills']",['player'],KeyError,B,"rename returns a new table, and it was not saved, so df keeps the old name. Use df = df.rename(...).",Renaming columns,PD-044,60
