@@ -21,7 +21,7 @@ Not today's LOs, so mention only briefly: reading coefficients, `class_weight` (
 
 ## <font color='blue'>Agenda</font>
 
-The lecture runs as five topics. The content below is planned for 104 minutes (about 87%). The remaining 16 minutes are buffer time, so planned content plus buffer makes the full 120 minutes.
+The lecture runs as five topics. Each topic ends with an **optional** quiz, which is not counted in the planned minutes; use it if time allows. The content below is planned for 104 minutes (about 87%). The remaining 16 minutes are buffer time, so planned content plus buffer makes the full 120 minutes.
 
 | Topic | What we do | Learning objectives covered | Minutes |
 |:-:|:--|:--|:-:|
@@ -214,6 +214,26 @@ print(proba2[:3].round(3))
 [0.12  0.094 0.092]
 ```
 
+### <font color='purple'>Quiz 1 (Optional)</font>
+
+> <font color="red">**🎯 Instructor Note**</font> This quiz is **optional**. Use it only if time allows; it is not part of the planned minutes.
+
+**Question:** `model.predict_proba(Xte)[:, 1]` returns values like 0.122 and 0.061. What do these numbers represent?
+
+**Options:**
+- A) The model's confidence that the order will NOT cancel
+- B) The predicted probability that the order will cancel
+- C) The order's distance in kilometres, rescaled
+- D) The final yes/no decision, already made
+
+**Correct Answer:** B
+
+**Explanation:**
+- **A)** Wrong: that is column 0. `[:, 1]` selects the probability of cancelling.
+- **B)** Correct: logistic regression outputs a probability for the positive class (cancelled) before any threshold is applied.
+- **C)** Wrong: these numbers come from the fitted model, not from any one input column.
+- **D)** Wrong: a probability is not yet a decision. Topic 4 turns it into one.
+
 ---
 
 ## <font color='blue'>Topic 2: The 90% Accuracy Trap</font> `9 min`
@@ -256,6 +276,26 @@ print(round(accuracy_score(yte, always_not_cancelled), 3))
 > <font color='green'>**The explanation learners should be able to give**</font> When one class is much bigger, predicting only that class already gets a high accuracy. So a high accuracy can mean the model never finds a single rare case, which is the only case we care about.
 
 > <font color="red">**🎯 Instructor Note**</font> Room check: ask 2 or 3 learners to give this explanation in their own words. Don't spend longer; Topic 3 shows the evidence in detail.
+
+### <font color='purple'>Quiz 2 (Optional)</font>
+
+> <font color="red">**🎯 Instructor Note**</font> This quiz is **optional**. Use it only if time allows; it is not part of the planned minutes.
+
+**Question:** A fraud dataset has 99 normal payments for every 1 fraud. A model always says "normal". Which statement is right?
+
+**Options:**
+- A) Its accuracy is 50%, because it only ever gives one answer
+- B) Its accuracy is 99%, yet it catches none of the fraud
+- C) Its accuracy is 1%, because it misses every fraud
+- D) Accuracy can't be calculated when the classes are this unequal
+
+**Correct Answer:** B
+
+**Explanation:**
+- **A)** Wrong: accuracy counts correct answers, and 99 of every 100 answers are correct.
+- **B)** Correct: the majority class alone gives 99%, and the rare class is never found. This is exactly why accuracy misleads.
+- **C)** Wrong: 1% is the share of fraud, not the accuracy.
+- **D)** Wrong: accuracy can be calculated; it just doesn't tell you what you need to know.
 
 ---
 
@@ -340,6 +380,26 @@ predicted = [0, 1, 1, 0, 0, 0, 1, 0, 1, 0]
 ```
 
 > <font color="red">**🎯 Instructor Note**</font> Answer: TN 5, FP 2, FN 1, TP 2, giving `[[5 2] [1 2]]`. There are 2 false alarms (orders 3 and 9) and 1 miss (order 5). Check that learners put actual on the rows.
+
+### <font color='purple'>Quiz 3 (Optional)</font>
+
+> <font color="red">**🎯 Instructor Note**</font> This quiz is **optional**. Use it only if time allows; it is not part of the planned minutes.
+
+**Question:** In `confusion_matrix(actual, predicted)` for a yes/no target, what does the bottom-left cell hold?
+
+**Options:**
+- A) Orders that were cancelled and flagged as cancelled
+- B) Orders that were not cancelled but flagged as cancelled
+- C) Orders that were cancelled but not flagged
+- D) Orders that were not cancelled and not flagged
+
+**Correct Answer:** C
+
+**Explanation:**
+- **A)** Wrong: that is the bottom-right cell, true positives.
+- **B)** Wrong: that is the top-right cell, false positives (false alarms).
+- **C)** Correct: the bottom row is actual 1 and the left column is predicted 0, so it holds the misses (false negatives).
+- **D)** Wrong: that is the top-left cell, true negatives.
 
 ---
 
@@ -470,6 +530,26 @@ print(confusion_matrix(yte, pred_bal).ravel())
 
 > <font color='green'>**Result**</font> At an ordinary 0.5 threshold, the balanced model catches 1 of 3 with 6 false alarms. It shifts the probabilities so the default threshold is less blind.
 
+### <font color='purple'>Quiz 4 (Optional)</font>
+
+> <font color="red">**🎯 Instructor Note**</font> This quiz is **optional**. Use it only if time allows; it is not part of the planned minutes.
+
+**Question:** A matrix has TP = 4, FP = 6, FN = 1. What is the precision?
+
+**Options:**
+- A) 0.8
+- B) 0.4
+- C) 0.6
+- D) 0.25
+
+**Correct Answer:** B
+
+**Explanation:**
+- **A)** Wrong: 0.8 is recall, 4 / (4 + 1).
+- **B)** Correct: precision is TP / (TP + FP) = 4 / 10 = 0.4.
+- **C)** Wrong: 0.6 is the share of flags that were false alarms, 6 / 10.
+- **D)** Wrong: there is no 4-out-of-16 calculation here.
+
 ---
 
 ## <font color='blue'>Topic 5: Every Threshold at Once: ROC and AUC</font> `17 min`
@@ -541,6 +621,26 @@ print(round(roc_auc_score(yte, proba2), 3))
 ```
 0.642
 ```
+
+### <font color='purple'>Quiz 5 (Optional)</font>
+
+> <font color="red">**🎯 Instructor Note**</font> This quiz is **optional**. Use it only if time allows; it is not part of the planned minutes.
+
+**Question:** Which line correctly computes the AUC?
+
+**Options:**
+- A) `roc_auc_score(yte, model.predict(Xte))`
+- B) `roc_auc_score(model.predict_proba(Xte)[:, 1], yte)`
+- C) `roc_auc_score(yte, model.predict_proba(Xte)[:, 1])`
+- D) `roc_auc_score(yte, (proba >= 0.5).astype(int))`
+
+**Correct Answer:** C
+
+**Explanation:**
+- **A)** Wrong: `.predict()` gives labels, so the ranking is lost.
+- **B)** Wrong: the arguments are swapped. True labels come first.
+- **C)** Correct: true labels first, then the probability of the positive class.
+- **D)** Wrong: this is the same as A, labels at a 0.5 threshold.
 
 ---
 
