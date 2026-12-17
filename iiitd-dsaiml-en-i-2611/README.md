@@ -23,4 +23,4 @@ Each session folder also has `Mentimeter/mentimeter_questions.csv`: 10 real-life
 |---|---|---|
 | Academic session 7 - Functions, Reusable Code and Reading Classes | `In Class Practice/` | `in_class_practice_pack.md` |
 | Academic session 7 - Functions, Reusable Code and Reading Classes | `Mentimeter/` | `quiz_functions_2026-12-08.csv` and `mentimeter_quiz_functions_2026-12-08.docx` (a second quiz set, alongside `mentimeter_questions.csv`), 6 code images in `Mentimeter/images/` |
-| Combined Quiz - Academic sessions 9 and 10 | `Mentimeter/` | `mentimeter_questions.csv`: 10 questions (5 on Dictionaries, JSON, Tuples and Sets; 5 on NumPy Arrays and Vectorisation), new contexts, no repeats from the session 9, 10 or Revision Session 1 quizzes |
+| Academic session 10 - NumPy Arrays and Vectorisation | `Mentimeter/` | `AC9 & AC10 Combined Quiz.csv`: 10 questions (5 on Session 9 Dictionaries, JSON, Tuples and Sets; 5 on Session 10 NumPy Arrays and Vectorisation), alongside `mentimeter_questions.csv`, no repeats from the session 9, 10 or Revision Session 1 quizzes |
