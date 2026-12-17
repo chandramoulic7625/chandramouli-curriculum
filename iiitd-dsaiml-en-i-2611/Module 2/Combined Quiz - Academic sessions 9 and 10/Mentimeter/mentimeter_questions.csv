@@ -1,0 +1,46 @@
+﻿Q No,Life Area,Question Type,Question,New Words,Word Meanings,Option A,Option B,Option C,Option D,Correct Answer,Explanation,Concept Applied,LO_ID,Timer (sec)
+1,Banks,Select answer (Quiz),"A loan app shows the interest rate for each loan type. The customer asks about a gold loan.
+rates = {""home"": 8.5, ""car"": 9.2}
+print(rates.get(""gold"", 0))
+What prints?",Interest rate; Gold loan,"Interest rate: the extra money a bank charges on a loan, as a percent per year. Gold loan: a loan you get by keeping your gold with the bank.",None,KeyError,8.5,0,D,"""gold"" is not a key, so get returns the fallback 0 instead of crashing.",Safe lookup with get (Session 9),PYDS-024,60
+2,Shopping,Select answer (Quiz),"A Tanishq store tracks how many rings of each metal are left. Silver rings are sold out.
+rings = {""gold"": 5, ""silver"": 0}
+print(""platinum"" in rings, ""silver"" in rings)
+What prints?",Hallmark; Sold out,Hallmark: a stamp that proves the purity of gold or silver. Sold out: none left to buy.,False False,False True,True False,KeyError,B,"""platinum"" is not a key, so False. ""silver"" is a key, so True, even though its value is 0. in checks keys, not values.",in checks dictionary keys (Session 9),PYDS-012,60
+3,Games (esports),Select answer (Quiz),"A Valorant team saves each match as a tuple: map, rounds won and rounds lost.
+match = (""Ascent"", 13, 9)
+map_name, won, lost = match
+print(won - lost)
+What prints?",Map; Round,Map: the game area where a match is played. Round: one short fight inside a match; the first team to win 13 wins the match.,4,13,ValueError,-4,A,"Unpacking follows the order: won is 13 and lost is 9, so 13 - 9 = 4.",Tuple unpacking (Session 9),PYDS-019,60
+4,Schooling,Select answer (Quiz),"A teacher's form saved some homework submissions more than once. Each number is a roll number.
+submitted = [12, 7, 12, 3, 7, 12]
+print(len(submitted) - len(set(submitted)))
+What prints?",Roll number; Submission,Roll number: the number given to each student in a class list. Submission: work handed in to the teacher.,0,2,3,6,C,"The list has 6 entries. The set keeps 12, 7 and 3, which is 3. So 6 - 3 = 3 extra copies were saved.",Set removes duplicates (Session 9),PYDS-031,60
+5,E-commerce,Select answer (Quiz),"During the Flipkart Big Billion Days, the server sends a shoe's details as JSON.
+import json
+text = '{""item"": ""Shoes"", ""in_stock"": true, ""sizes"": [7, 8, 9]}'
+shoe = json.loads(text)
+print(shoe[""in_stock""], shoe[""sizes""][1])
+What prints?",In stock; Big Billion Days,In stock: available to buy right now. Big Billion Days: Flipkart's yearly festive sale.,true 8,True 7,True 8,Error: sizes is text,C,"json.loads turns JSON true into Python's True and the JSON array into a list. Index 1 of [7, 8, 9] is 8.",JSON to Python types (Session 9),API-014,60
+6,Crafts,Select answer (Quiz),"A potter wants to total the cost of clay cups. The notebook starts with a plain import.
+import numpy
+cups = np.array([40, 55, 30])
+What happens on the second line?",Potter; Clay,Potter: a person who makes pots and cups from clay. Clay: soft earth that hardens when baked.,It builds the array,ImportError,NameError,It builds a list,C,"import numpy creates only the name numpy. np was never defined, so Python raises a NameError. Use import numpy as np.",Import with an alias (Session 10),PYOOP-029,45
+7,Sports,Select answer (Quiz),"Each row is one bowler. The three numbers are runs given in their first three overs.
+runs = np.array([[6, 4, 12], [8, 2, 10]])
+print(runs.shape)
+What prints?",Bowler; Over,Bowler: the cricket player who throws the ball to the batter. Over: a set of 6 balls bowled by one bowler.,"(3, 2)","(2, 3)","(6,)","(2,)",B,"There are 2 inner lists (rows) with 3 values each (columns), so the shape is (2, 3).",Array from a nested list (Session 10),NP-001,45
+8,Phones (usage monitoring),Select answer (Quiz),"A fitness app records your steps from Monday to Sunday.
+steps = np.array([4000, 8000, 6500, 10000, 3000, 9000, 7000])
+print(steps[1::3])
+What prints?",Step count; Fitness app,Step count: the number of steps you walk in a day. Fitness app: a phone app that tracks exercise and health.,[8000 3000],[ 8000 10000  7000],[4000 10000 7000],[8000 6500 10000],A,"Start at position 1 and jump 3 each time: positions 1 and 4, which are 8000 and 3000. Position 7 does not exist.",Slicing with a step (Session 10),NP-010,60
+9,Banks,Select answer (Quiz),"A bank adds 5% interest to three fixed deposits at once. No loop is used.
+deposits = np.array([1000, 5000, 20000])
+print(deposits * 1.05)
+What prints?",Fixed deposit; Interest,Fixed deposit: money kept in a bank for a set time to earn interest. Interest: the extra money the bank pays you on savings.,[ 1050.  5000. 20000.],26250.0,Error: a loop is needed,[ 1050.  5250. 21000.],D,"Multiplying an array by a number applies it to every element, so all three deposits grow by 5%.",Vectorised arithmetic (Session 10),NP-007,60
+10,Stores / Sales,Select answer (Quiz),"Each row is one Reliance Smart store. The two columns are morning and evening sales (in ₹ thousands). Each shift gets its own festive boost.
+sales = np.array([[100, 200], [150, 250], [120, 220]])
+boost = np.array([10, 20])
+total = sales + boost
+print(total[-1])
+What prints?",Shift; Festive boost,"Shift: a fixed part of the working day, such as morning or evening. Festive boost: extra sales during a festival.",ValueError: the shapes do not fit,[130 240],[120 220],[130 230],B,"The shapes are (3, 2) and (2,). The last dimensions match (2 and 2), so boost is added to every row. The last row becomes 120 + 10 and 220 + 20.",Broadcasting: shapes that fit (Session 10),NP-018,60
