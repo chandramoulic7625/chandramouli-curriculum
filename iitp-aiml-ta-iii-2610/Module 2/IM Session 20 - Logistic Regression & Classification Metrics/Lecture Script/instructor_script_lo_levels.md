@@ -21,7 +21,7 @@ Not today's LOs, so mention only briefly: reading coefficients, `class_weight` (
 
 ## <font color='blue'>Agenda</font>
 
-The lecture runs as five topics. Planned teaching takes 104 of the 120 minutes (about 87%). The remaining 16 minutes are a buffer for edge scenarios and doubts.
+The lecture runs as five topics. The content below is planned for 104 minutes (about 87%). The remaining 16 minutes are buffer time, so planned content plus buffer makes the full 120 minutes.
 
 | Topic | What we do | Learning objectives covered | Minutes |
 |:-:|:--|:--|:-:|
@@ -31,11 +31,11 @@ The lecture runs as five topics. Planned teaching takes 104 of the 120 minutes (
 | 4 | Score it, then choose the threshold | Compute precision, recall and F1 from a confusion matrix<br>Convert predicted probabilities into class labels at a chosen threshold | 26 |
 | 5 | Every threshold at once: ROC and AUC | Compute an ROC curve and its AUC from predicted probabilities | 17 |
 | — | Closing: Outcome & Summary | | 12 |
-| | **Planned teaching** | | **104** |
-| — | Buffer: edge scenarios and doubts | | 16 |
+| | **Planned content** | | **104** |
+| — | Buffer: edge cases and doubts, picked by the IM | | 16 |
 | | **Total** | | **120** |
 
-> <font color="red">**🎯 Instructor Note**</font> Pace: Topic 2 is short on purpose, because learners only need to explain it. Don't plan to fill the buffer. Use it when a doubt or an edge case comes up, from the "Edge Scenarios" section below. If the class runs to time, finish early with open doubts.
+> <font color="red">**🎯 Instructor Note**</font> Pace: Topic 2 is short on purpose, because learners only need to explain it. The 16-minute buffer has no set content. Use it for edge cases and doubts you choose, as they come up during the session. If it isn't needed, finish with open doubts.
 
 ---
 
@@ -541,68 +541,6 @@ print(round(roc_auc_score(yte, proba2), 3))
 ```
 0.642
 ```
-
----
-
-## <font color='blue'>Buffer: Edge Scenarios and Doubts</font> `16 min`
-
-> <font color="red">**🎯 Instructor Note**</font> This buffer is unplanned on purpose. Use these only when a learner asks or the class gets stuck, at whatever point in the session it comes up. Each one runs in the same notebook. You don't need to cover them all.
-
-### <font color='green'>Edge 1: "Why do we need stratify?"</font>
-
-Without `stratify`, the number of cancellations in the test set depends on luck.
-
-```python
-for seed in [3, 9]:
-    _, _, _, y_test = train_test_split(X, y, test_size=0.25, random_state=seed)
-    print("seed", seed, "→ cancellations in test:", y_test.sum())
-```
-
-**Output**
-
-```
-seed 3 → cancellations in test: 1
-seed 9 → cancellations in test: 6
-```
-
-> <font color='green'>**Result**</font> One split has 1 cancellation to learn from and test on, and another has 6. With `stratify=y`, every split keeps the 1-in-10 rate.
-
-### <font color='green'>Edge 2: "How do I know column 1 is 'cancelled'?"</font>
-
-```python
-print(model.classes_)
-```
-
-**Output**
-
-```
-[0 1]
-```
-
-> <font color='green'>**Result**</font> `predict_proba` columns follow `model.classes_`, so column 1 is the class `1`, which is cancelled.
-
-### <font color='green'>Edge 3: "What if the threshold is 0?"</font>
-
-```python
-pred_all = (proba >= 0).astype(int)
-print(pred_all.sum(), round(precision_score(yte, pred_all), 3), recall_score(yte, pred_all))
-```
-
-**Output**
-
-```
-30 0.1 1.0
-```
-
-> <font color='green'>**Result**</font> Every order is flagged, so recall is a perfect 1.0, but precision equals the cancellation rate (0.1). Perfect recall on its own means nothing.
-
-### <font color='green'>Edge 4: "Why the warning when nothing is flagged?"</font>
-
-At threshold 0.5, nothing is flagged, so precision divides by 0. scikit-learn warns "Precision is ill-defined…" and returns 0. Adding `zero_division=0` states that choice openly and removes the warning.
-
-### <font color='green'>Edge 5: "What if the test set has no cancellations at all?"</font>
-
-Recall and AUC can't be calculated, because there is nothing to catch. Depending on the scikit-learn version, `roc_auc_score` either raises an error or returns `nan` with the warning "Only one class is present in y_true". This is one more reason to use `stratify=y`.
 
 ---
 
