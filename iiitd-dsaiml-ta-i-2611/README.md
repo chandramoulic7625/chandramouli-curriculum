@@ -31,3 +31,18 @@ Tutorial Sessions 1–3 (60 min each) have no topics yet, so they have no docs.
 | 02 | Academic Session 2 - Your AI Toolkit: What to Use When | 2026-12-14 | [lecture-02-your-ai-toolkit-what-to-use-when](module-01-generative-ai-and-data-foundations/lecture-02-your-ai-toolkit-what-to-use-when/) |
 | 03 | Academic Session 3 - Prompting Patterns: Chaining Critique and Personas | 2026-12-16 | [lecture-03-prompting-patterns-chaining-critique-and-personas](module-01-generative-ai-and-data-foundations/lecture-03-prompting-patterns-chaining-critique-and-personas/) |
 | 04 | Academic Session 4 - AI for Documents and Research | 2026-12-21 | [lecture-04-ai-for-documents-and-research](module-01-generative-ai-and-data-foundations/lecture-04-ai-for-documents-and-research/) |
+
+### LO-level lecture scripts
+
+`lecture-script-lo-levels.md` sits beside the unchanged `lecture-script.md` in Module 0 lecture 04 and Module 1 lectures 01–04. It is the LO-levels version: LO IDs and levels from the LO bank, 104 planned minutes plus a 16-minute buffer, optional quizzes, and a timed student try for every level 3+ LO. Lecture 04 also has `data/kalyani_vendor_policy.txt`, used by its LO-level script.
+
+## Module 5 — Python for Data
+
+These folders hold the LO-levels script as `lecture-script.md` (no earlier version exists for this batch). The same scripts sit in [EN-I](../iiitd-dsaiml-en-i-2611/) as `instructor_script_lo_levels.md`, since the curriculum is identical. Lecture 07 has no `pre-read.md` yet; EN-I's Academic session 7 has one for the same curriculum.
+
+| Lecture | Calendar title | Date (Dec calendar, to be revised) | Folder |
+|---|---|---|---|
+| 05 | Academic Session 5 - Variables and Condition Logic in Colab | 2026-12-23 | [lecture-05-variables-and-condition-logic-in-colab](module-05-python-for-data/lecture-05-variables-and-condition-logic-in-colab/) |
+| 06 | Academic Session 6 - Loops and Tracing What Runs | 2026-12-28 | [lecture-06-loops-and-tracing-what-runs](module-05-python-for-data/lecture-06-loops-and-tracing-what-runs/) |
+| MC 1 | Masterclass 1 - Where LLMs Work and Fail | 2026-12-29 | [masterclass-01-where-llms-work-and-fail](module-05-python-for-data/masterclass-01-where-llms-work-and-fail/) |
+| 07 | Academic Session 7 - Functions for Reusable Code and Reading Classes | 2026-12-30 | [lecture-07-functions-for-reusable-code-and-reading-classes](module-05-python-for-data/lecture-07-functions-for-reusable-code-and-reading-classes/) |

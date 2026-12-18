@@ -13,3 +13,4 @@ Layout: `Module N/<Session title as per calendar>/` with `Lecture Script/instruc
 | Module 2: Classical ML | Masterclass - The Mathematics Behind Learning - Lines, Curves & Errors | 2026-12-18 | `data/patna_delivery_times.csv`, 2 images in `images/`; `instructor_script_lo_levels.md` (LO-level version, alongside the original) |
 | Module 2: Classical ML | IM Session 21 - Decision Trees & Random Forests | 2026-12-22 | `data/patna_orders_full.csv`, 4 images in `images/`; `instructor_script_lo_levels.md` (LO-level version, alongside the original) |
 | Module 2: Classical ML | IM Session 22 - Cross-Validation & Final Model Selection | 2026-12-24 | `data/patna_orders_full.csv`, 3 images in `images/`; `instructor_script_lo_levels.md` (LO-level version, alongside the original) |
+| Module 2: Classical ML | IM Session 23 - Customer Clustering & Dimensionality Reduction | 2026-12-29 | `data/patna_orders_full.csv`, 2 images in `images/`; LO-level format from the start |

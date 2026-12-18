@@ -31,3 +31,7 @@ Dates are from the current TE-I calendar. Its Module 1 dates overlap with the Mo
 | 02 | Academic Session 2 - Your AI Toolkit: What to Use When | 2026-12-14 | [lecture-02-your-ai-toolkit-what-to-use-when](module-01-generative-ai-and-data-foundations/lecture-02-your-ai-toolkit-what-to-use-when/) |
 | 03 | Academic Session 3 - Prompting Patterns: Chaining Critique and Personas | 2026-12-16 | [lecture-03-prompting-patterns-chaining-critique-and-personas](module-01-generative-ai-and-data-foundations/lecture-03-prompting-patterns-chaining-critique-and-personas/) |
 | 04 | Academic Session 4 - AI for Documents and Research | 2026-12-21 | [lecture-04-ai-for-documents-and-research](module-01-generative-ai-and-data-foundations/lecture-04-ai-for-documents-and-research/) |
+
+### LO-level lecture scripts
+
+`lecture-script-lo-levels.md` sits beside the unchanged `lecture-script.md` in Module 0 lecture 04 and Module 1 lectures 01–04. It is the LO-levels version: LO IDs and levels from the LO bank, 104 planned minutes plus a 16-minute buffer, optional quizzes, and a timed student try for every level 3+ LO. Module 1 lecture 04 also has `data/kalyani_vendor_policy.txt`, used by its LO-level script.
