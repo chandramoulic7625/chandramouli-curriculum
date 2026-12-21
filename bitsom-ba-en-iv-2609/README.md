@@ -1,6 +1,6 @@
 # BITSoM-BA-EN-IV-2609
 
-Folder layout: `Additional Sessions/<track>/<Session title>/` with `Lecture Script/instructor_script.md`, `Pre reads/pre_read.md` and `Slides/`, as in the calendar-title layout described in the root [README](../README.md).
+Folder layout: `Additional Sessions/<track>/<Session title>/` with `Lecture Script/instructor_script.md`, `Pre reads/pre_read.md`, `Slides/` and `Student Notes/`, as in the calendar-title layout described in the root [README](../README.md).
 
 ## Additional Sessions — SQL
 
@@ -22,11 +22,15 @@ LO statements and levels: [SQL Sessions LOs (curriculum-aligned).csv](Additional
 | `Lecture Script/handout/` | Student handout (Markdown and a 3-page PDF) with the student tries |
 | `Lecture Script/images/` | Schema diagrams used in the script |
 | `Pre reads/pre_read.md` | Pre-read for learners |
-| `Slides/SQL Session N - Interactive Deck.html` | Interactive HTML deck (Session 1: 24 slides, Session 2: 23). Open in Chrome or Safari and present full screen |
+| `Slides/SQL Session N - Interactive Deck.html` | Interactive HTML deck (Session 1: 26 slides, Session 2: 25). Open in Chrome or Safari and present full screen |
+| `Student Notes/SQL Session N - Student Notes.html` | Student notes as one HTML page: the session's concepts, worked queries, reveal-the-solution tries and quick checks. Its "You will be able to" list matches the deck. Works offline, with a light/dark theme |
 
 ### Using the decks
 
-- Keys: ← → move, **T** opens the Topics dashboard; each topic card jumps to its topic.
+- Keys: ← → move, **T** opens the Topics dashboard (each topic card jumps to its topic), **B** (or the Break button) opens a break screen with a countdown and fun facts, **F** goes full screen.
+- Each deck opens with the title, tool logos and duration, then a "What we will learn" page and the Topics page (number, LO code, name, a one-line description and minutes). No LO levels are shown to learners.
+- Each deck ends with a **Check yourself** slide that repeats the opening "you will be able to" list for learners to tick off.
+- Slides scale their text to fill the screen; look for the *Do you know?* / *Room tip* / *Just for fun* pill at the top right of many slides.
 - Every code block has a **Copy** button for pasting into the compiler.
 - Live widgets — Session 1: foreign-key simulator, column picker, WHERE explorer, forgotten-WHERE simulator, ORDER BY explorer. Session 2: join matcher, INNER vs LEFT switch, GROUP BY chart, one-number question builder. All widget numbers match SQLite on the same data.
-- Fonts (Outfit, Instrument Sans, JetBrains Mono; SIL Open Font License) are embedded, so each deck is one file that works offline.
+- Colours are shades of blue and green. Fonts (IBM Plex Sans and IBM Plex Mono; SIL Open Font License) are embedded, so each deck and each notes page is one file that works offline.
