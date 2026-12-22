@@ -19,7 +19,7 @@ chandramouli-curriculum/
 
 Batches created before the layout above use the calendar-title layout instead:
 `<batch-id>/Module N/<Session title as per calendar>/Lecture Script/instructor_script.md` and `.../Pre reads/pre_read.md`
-(IIITD-DSAIML-EN-I-2611, IITP-AIML-TA-III-2610, and BITSoM-BA-EN-IV-2609 under `Additional Sessions/SQL/`). Each batch README says which layout it uses.
+(IIITD-DSAIML-EN-I-2611, IITP-AIML-TA-III-2610, BITSoM-BA-EN-IV-2609 under `Additional Sessions/SQL/`, and IITH-AIMLX-EN-II-2607 under `PSC Session - Keras/`). Each batch README says which layout it uses.
 
 ## Batches
 
@@ -29,6 +29,7 @@ Batches created before the layout above use the calendar-title layout instead:
 | IIITD-DSAIML-EN-I-2611 | [iiitd-dsaiml-en-i-2611/](iiitd-dsaiml-en-i-2611/) |
 | IIITD-DSAIML-TA-I-2611 | [iiitd-dsaiml-ta-i-2611/](iiitd-dsaiml-ta-i-2611/) — start postponed to Jan 2027; includes Module 0 filler sessions |
 | IIITD-DSAIML-TE-I-2611 | [iiitd-dsaiml-te-i-2611/](iiitd-dsaiml-te-i-2611/) — start postponed to Jan 2027; includes Module 0 filler sessions |
+| IITH-AIMLX-EN-II-2607 | [iith-aimlx-en-ii-2607/](iith-aimlx-en-ii-2607/) — PSC Session - Keras (Bike-Share Rush Hour: script, pre-read, interactive deck, TA guide) |
 | IITP-AIML-TA-III-2610 | [iitp-aiml-ta-iii-2610/](iitp-aiml-ta-iii-2610/) |
 
 ## Naming rules
