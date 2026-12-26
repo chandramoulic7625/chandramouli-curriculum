@@ -1,0 +1,37 @@
+﻿Q No,Life Area,Question Type,Question,New Words,Word Meanings,Option A,Option B,Option C,Option D,Correct Answer,Explanation,Concept Applied,LO_ID,Timer (sec)
+1,Movies,Select answer (Quiz),"A tokenizer reads a movie review. The word ""good"" is 1 token, but the word ""Baahubali"" is several tokens.
+Why?",Review; Several,Review: what someone thinks about a film. Several: more than two.,Long words are not allowed as one token,It gives one token to every two letters,Rare words are built from smaller pieces,A capital letter always adds extra tokens,C,Common words have their own token. Rare names are split into smaller pieces that the tokenizer knows.,Subword tokens,LLM-003,45
+2,Phones,Select answer (Quiz),"You send only the word ""ok"" in a long chat with an assistant.
+What does the model read for this reply?",Assistant; Chat,"Assistant: a helper, here an AI program. Chat: a conversation by text.","The system prompt, the earlier messages and ""ok""","Only the word ""ok"", because it is the new message","Only your first message and the word ""ok""","The word ""ok"" and the date and time of the chat",A,"The model does not remember past calls. The earlier chat and the system prompt are sent again, and all of it counts.",What fills the context window,LLM-006,45
+3,College,Select answer (Quiz),"A model has a window of 8,000 tokens.
+system prompt: 500
+earlier chat: 5,000
+new question: 500
+What is the longest answer that fits?",Window; Longest,Window: the most tokens the model can hold at once. Longest: with the greatest length.,"8,000","2,500","7,500","2,000",D,"500 + 5,000 + 500 = 6,000. The answer shares the same window, so 2,000 tokens are left.",Input and output share the window,LLM-006,60
+4,Banks,Select answer (Quiz),"A bank's script calls a Claude model. The reply has a thinking block and then a text block.
+Which code prints only the text for the customer?",Script; Block,Script: a small program. Block: one part of the reply.,"text = str(reply)
+print(""Reply from the bank:"")
+print(text)","for b in reply.content:
+    if b.type == ""text"":
+        print(b.text)",print(reply.content[0].text),print(reply.usage),B,"Check the type of each block and keep the text. The first block here is a thinking block, which has no text.",Extracting text from the envelope,LLM-015,60
+5,Stores,Select answer (Quiz),"A shop's Python file has this line, and the file is on GitHub:
+client = OpenAI(api_key=""sk-..."")
+What is the safest fix?",GitHub; Safest,GitHub: a website where people store and share code. Safest: with the least danger.,Give the file a new name that nobody will ever guess,"Add a comment above the line that says ""do not copy""","Cancel this key, create a new one, and keep it in .env",Move the line to the end of the file,C,"Anyone may have copied the key, so it must be cancelled. Keys belong in .env, which is never uploaded.",Keeping API keys safe,LLM-015,60
+6,Shopping,Select answer (Quiz),"A Croma store reads the bill number from 2,000 emails. The answer must be the same every time.
+The model accepts temperature. Which settings fit?",Bill number; Setting,"Bill number: the number printed on a bill. Setting: something you can change, like volume.","temperature = 1.5, a limit of 500 tokens","temperature = 0, a limit of 30 tokens","temperature = 0, a limit of 1 token","temperature = 2, a limit of 30 tokens",B,"A temperature of 0 gives the steadiest answer. 30 tokens are enough for a bill number, but 1 token would cut it off.",Settings for a factual task,LLM-010,45
+7,Sports,Select answer (Quiz),"A cricket club wants ten very different team slogans.
+The model accepts temperature. Which change helps most?",Slogan; Club,Slogan: a short line that people remember. Club: a group that plays or meets together.,Set the temperature to 0,Set the reply limit to 5 tokens,Remove the whole system prompt,Raise the temperature to about 1.1,D,"A higher temperature gives less likely words a better chance, so the ideas vary more.",Settings for ideas,LLM-010,45
+8,E-commerce,Select answer (Quiz),"A Flipkart seller makes one model call:
+1,000 input tokens at $2 per million
+500 output tokens at $10 per million
+What does the call cost?",Input; Output,Input: what you send to the model. Output: what the model writes back.,$0.007,$0.003,$0.015,$0.018,A,Input: $0.002. Output: $0.005. Together: $0.007. Each part has its own price.,Cost of a call,LLM-021,60
+9,Esports,Select answer (Quiz),"A Free Fire MAX help chat needs at least 90% good answers within 2 seconds.
+Model A: 85%, 1 second, $10 a month
+Model B: 92%, 1.5 seconds, $60 a month
+Model C: 98%, 4 seconds, $200 a month
+Which model fits?",Help chat; Within,Help chat: a place to ask for support. Within: not more than.,Model A,Model C,Model B,None of them,C,"Model A misses the quality bar, and Model C is too slow. Only Model B passes both limits.",Choosing a model,LLM-022,60
+10,Schooling,Select answer (Quiz),"A school checks homework at night. Nobody is waiting for the answer.
+Two models pass the quality bar:
+Model X: $0.002 per page, 1 second
+Model Y: $0.0005 per page, 9 seconds
+The school has 20,000 pages a month. Which choice is best defended?",Homework; Defend,Homework: school work you do at home. Defend: give reasons for your choice.,"Model X: $40 a month, because a faster model is always the better one","Model Y: $10 a month instead of $40, and the wait does not matter",Model X: $4 a month,Both cost the same,B,"20,000 × $0.0005 = $10, and 20,000 × $0.002 = $40. Speed has no value here, so the cheaper model wins.",Monthly cost and latency,LLM-022,60

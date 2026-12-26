@@ -1,0 +1,241 @@
+order_id,stall,order_hour,distance_km,items,bill_amount,prep_min,temp_c,rain,delivery_min,late
+D501,Baner,9,1.2,3,130,4.0,22.6,Rain,21.6,On time
+D502,Kothrud,10,3.4,7,310,10.9,28.8,Dry,27.1,On time
+D503,Baner,12,3.6,7,300,11.9,29.6,Dry,31.9,Late
+D504,Baner,20,1.2,4,150,7.2,21.1,Dry,14.2,On time
+D505,Kothrud,14,2.0,4,130,8.6,29.2,Dry,20.9,On time
+D506,Aundh,20,3.9,1,60,3.4,21.4,Dry,21.8,On time
+D507,Baner,19,3.0,3,140,9.6,20.9,Rain,30.6,Late
+D508,Baner,10,3.3,8,360,10.7,25.5,Dry,28.4,On time
+D509,Baner,14,3.6,5,180,4.9,28.9,Rain,35.3,Late
+D510,Baner,12,3.8,3,140,7.5,30.1,Dry,28.6,On time
+D511,Kothrud,18,1.1,1,60,4.2,26.3,Dry,14.1,On time
+D512,Kothrud,15,3.1,2,60,8.5,30.6,Dry,22.1,On time
+D513,Baner,19,5.4,6,230,10.6,23.5,Dry,37.4,Late
+D514,Kothrud,10,2.9,5,190,8.0,22.4,Rain,28.3,On time
+D515,Kothrud,14,2.2,7,280,12.9,31.0,Rain,33.6,Late
+D516,Baner,13,4.0,7,290,9.8,28.2,Rain,38.1,Late
+D517,Baner,14,2.6,6,240,7.3,31.3,Dry,24.5,On time
+D518,Baner,20,3.3,3,150,8.5,19.1,Dry,19.9,On time
+D519,Aundh,9,5.6,4,180,9.9,21.1,Rain,39.9,Late
+D520,Aundh,19,3.5,1,30,4.5,24.4,Dry,21.8,On time
+D521,Baner,15,1.0,8,340,12.8,30.3,Dry,19.0,On time
+D522,Kothrud,13,2.5,4,150,10.5,29.5,Dry,23.4,On time
+D523,Kothrud,15,1.9,4,120,6.5,28.3,Rain,24.6,On time
+D524,Baner,17,3.2,6,260,4.5,28.7,Dry,23.7,On time
+D525,Baner,18,4.3,2,70,6.7,25.9,Dry,30.8,Late
+D526,Kothrud,19,4.4,6,280,9.0,22.5,Dry,29.7,On time
+D527,Baner,9,1.3,5,210,10.0,23.4,Rain,22.6,On time
+D528,Kothrud,20,4.6,5,240,8.8,20.8,Dry,31.3,Late
+D529,Aundh,11,2.4,4,190,6.9,28.8,Rain,27.9,On time
+D530,Aundh,17,2.8,1,20,3.2,26.9,Rain,26.6,On time
+D531,Kothrud,15,4.7,8,370,9.3,26.9,Rain,35.9,Late
+D532,Baner,20,1.7,7,290,9.4,19.6,Dry,21.5,On time
+D533,Aundh,18,5.8,3,120,5.2,25.4,Dry,34.6,Late
+D534,Baner,12,1.1,1,20,6.2,30.5,Dry,16.2,On time
+D535,Aundh,18,2.5,3,110,7.8,22.6,Rain,26.0,On time
+D536,Aundh,11,2.6,1,100,3.9,30.2,Dry,21.7,On time
+D537,Aundh,9,4.1,8,340,13.1,23.3,Dry,32.8,Late
+D538,Baner,14,2.6,4,90,7.0,31.7,Dry,22.9,On time
+D539,Baner,16,3.2,2,120,5.0,29.0,Rain,30.3,Late
+D540,Baner,14,1.9,8,340,12.6,29.8,Dry,20.7,On time
+D541,Baner,15,1.8,1,30,5.3,30.0,Dry,16.9,On time
+D542,Kothrud,16,4.0,6,270,8.4,28.2,Rain,37.1,Late
+D543,Baner,13,5.8,3,130,8.0,32.1,Dry,36.1,Late
+D544,Kothrud,16,7.0,8,320,13.9,30.9,Dry,46.0,Late
+D545,Baner,14,7.2,4,200,5.5,28.7,Rain,43.6,Late
+D546,Baner,9,2.3,6,260,9.0,25.2,Dry,18.6,On time
+D547,Kothrud,14,1.3,8,360,7.8,31.1,Dry,16.7,On time
+D548,Baner,19,3.6,4,170,7.4,22.8,Rain,26.5,On time
+D549,Kothrud,10,3.1,4,170,11.6,23.3,Rain,36.1,Late
+D550,Kothrud,17,3.0,7,300,10.7,28.5,Rain,30.7,Late
+D551,Baner,10,6.6,3,110,6.4,26.4,Dry,41.9,Late
+D552,Baner,20,4.5,6,230,9.7,18.4,Rain,36.1,Late
+D553,Aundh,12,2.2,7,310,8.7,29.8,Dry,20.9,On time
+D554,Baner,11,0.5,5,210,8.8,26.9,Rain,17.8,On time
+D555,Kothrud,13,4.6,3,140,6.1,31.7,Dry,25.7,On time
+D556,Baner,18,7.1,3,130,5.4,25.9,Dry,39.5,Late
+D557,Baner,11,4.2,7,280,11.7,26.3,Dry,33.1,Late
+D558,Aundh,11,1.7,6,270,9.0,31.1,Dry,16.0,On time
+D559,Kothrud,16,3.6,5,200,8.9,29.1,Dry,28.4,On time
+D560,Aundh,8,2.4,7,270,9.2,20.4,Rain,27.5,On time
+D561,Aundh,18,3.9,7,290,10.5,23.7,Rain,33.9,Late
+D562,Aundh,16,2.4,6,270,10.3,26.6,Rain,30.1,Late
+D563,Kothrud,11,3.9,5,230,8.4,27.6,Rain,37.2,Late
+D564,Kothrud,10,2.5,3,100,9.2,24.9,Dry,22.1,On time
+D565,Kothrud,14,1.4,6,230,9.3,25.6,Rain,23.5,On time
+D566,Aundh,16,3.7,8,320,11.8,31.0,Dry,30.2,Late
+D567,Kothrud,16,1.9,4,150,7.4,28.6,Rain,23.8,On time
+D568,Aundh,14,4.9,2,80,7.4,30.3,Rain,39.3,Late
+D569,Kothrud,9,3.5,7,310,9.4,24.4,Dry,25.6,On time
+D570,Baner,18,1.1,3,120,5.1,25.5,Dry,13.6,On time
+D571,Kothrud,13,3.4,1,20,5.0,29.6,Dry,18.6,On time
+D572,Kothrud,20,1.5,6,210,8.9,20.8,Dry,17.0,On time
+D573,Aundh,11,2.0,3,90,5.7,28.8,Dry,14.1,On time
+D574,Kothrud,8,3.4,5,200,11.0,20.5,Dry,31.4,Late
+D575,Aundh,16,4.9,3,130,6.3,28.2,Rain,35.1,Late
+D576,Kothrud,17,5.6,3,90,7.1,29.9,Dry,34.1,Late
+D577,Baner,10,3.4,1,50,2.9,26.9,Dry,22.1,On time
+D578,Aundh,13,1.0,7,310,8.9,31.9,Dry,15.6,On time
+D579,Aundh,17,3.9,4,220,7.2,25.9,Rain,32.5,Late
+D580,Aundh,8,1.0,7,270,12.7,20.1,Dry,52.2,Late
+D581,Aundh,18,4.4,5,210,7.9,25.5,Dry,32.5,Late
+D582,Kothrud,16,2.4,5,220,8.9,28.4,Rain,30.7,Late
+D583,Kothrud,15,1.3,6,260,6.2,29.9,Dry,16.4,On time
+D584,Kothrud,19,2.1,7,310,9.3,22.4,Rain,26.5,On time
+D585,Kothrud,20,2.3,8,340,10.8,19.7,Dry,23.4,On time
+D586,Baner,16,1.6,1,60,6.3,30.4,Dry,18.2,On time
+D587,Aundh,18,1.3,5,210,9.3,26.0,Rain,28.8,On time
+D588,Kothrud,19,1.7,1,40,2.3,24.2,Dry,15.3,On time
+D589,Aundh,12,1.5,5,170,10.1,29.8,Dry,17.8,On time
+D590,Baner,16,3.9,2,130,6.9,29.0,Dry,25.1,On time
+D591,Baner,13,3.2,7,260,11.6,30.3,Dry,27.1,On time
+D592,Kothrud,16,2.3,1,40,3.1,29.1,Dry,17.2,On time
+D593,Baner,12,3.4,1,40,7.6,31.1,Dry,29.1,On time
+D594,Baner,19,5.6,4,150,4.6,25.3,Dry,33.2,Late
+D595,Kothrud,17,2.0,1,20,4.8,29.4,Dry,19.5,On time
+D596,Baner,13,2.8,2,90,5.8,30.8,Dry,20.3,On time
+D597,Baner,15,1.9,2,50,6.7,31.6,Dry,15.5,On time
+D598,Baner,11,4.5,8,360,11.5,28.6,Dry,39.2,Late
+D599,Kothrud,14,1.3,1,100,4.0,29.0,Dry,19.6,On time
+D600,Baner,16,3.3,5,240,11.1,28.8,Dry,29.5,On time
+D601,Baner,16,2.7,4,110,4.5,28.4,Dry,22.7,On time
+D602,Baner,20,0.9,4,180,6.4,18.8,Rain,19.5,On time
+D603,Baner,13,6.8,4,170,6.9,30.0,Dry,42.6,Late
+D604,Kothrud,19,1.7,7,290,11.9,22.4,Rain,36.0,Late
+D605,Kothrud,14,4.7,1,60,5.4,27.3,Rain,35.7,Late
+D606,Kothrud,11,3.3,1,30,2.1,28.9,Dry,22.2,On time
+D607,Kothrud,9,3.0,4,180,11.1,24.8,Dry,28.8,On time
+D608,Baner,17,1.1,3,110,6.5,26.2,Rain,21.0,On time
+D609,Kothrud,19,3.1,8,310,13.2,22.9,Dry,28.3,On time
+D610,Aundh,8,1.0,5,220,11.8,19.9,Dry,19.5,On time
+D611,Baner,10,2.2,7,320,9.7,26.8,Dry,20.4,On time
+D612,Baner,16,1.2,5,200,9.1,30.0,Dry,19.1,On time
+D613,Kothrud,9,1.5,4,200,5.2,19.2,Rain,19.7,On time
+D614,Aundh,10,1.7,6,250,8.3,27.9,Dry,19.2,On time
+D615,Baner,12,4.6,8,320,13.7,30.0,Dry,34.9,Late
+D616,Baner,18,5.3,3,110,6.3,24.9,Rain,39.8,Late
+D617,Kothrud,18,3.5,3,110,8.3,25.7,Dry,25.2,On time
+D618,Baner,16,3.3,1,60,4.9,29.0,Rain,51.2,Late
+D619,Kothrud,15,1.5,8,350,12.4,30.7,Rain,27.2,On time
+D620,Kothrud,8,4.3,8,340,12.3,20.0,Dry,32.4,Late
+D621,Aundh,12,4.2,3,160,10.1,28.0,Rain,40.4,Late
+D622,Aundh,12,2.6,8,320,12.2,29.7,Dry,25.6,On time
+D623,Kothrud,12,4.5,4,180,7.9,29.5,Dry,32.3,Late
+D624,Baner,20,2.1,3,130,7.7,18.2,Rain,26.8,On time
+D625,Kothrud,18,5.0,3,80,5.8,26.3,Rain,37.3,Late
+D626,Kothrud,10,1.8,8,340,9.5,22.5,Rain,26.1,On time
+D627,Baner,9,2.9,8,330,7.1,22.3,Rain,25.8,On time
+D628,Aundh,19,4.4,1,80,6.0,23.8,Dry,46.9,Late
+D629,Baner,19,1.1,3,120,7.1,22.3,Dry,11.0,On time
+D630,Baner,8,2.2,7,320,9.8,19.2,Rain,28.1,On time
+D631,Aundh,8,8.5,7,310,11.8,19.4,Dry,53.4,Late
+D632,Baner,14,3.1,7,260,11.0,32.1,Dry,23.5,On time
+D633,Kothrud,15,3.8,3,150,6.2,29.7,Rain,34.9,Late
+D634,Kothrud,13,2.4,6,270,10.6,31.6,Dry,28.2,On time
+D635,Baner,20,2.1,2,90,6.8,22.8,Dry,19.8,On time
+D636,Aundh,17,2.5,5,210,9.8,27.4,Dry,25.5,On time
+D637,Kothrud,18,2.8,1,80,6.8,26.3,Dry,22.0,On time
+D638,Aundh,18,0.8,5,210,9.2,25.0,Rain,20.8,On time
+D639,Baner,18,3.0,8,360,12.4,28.9,Dry,25.7,On time
+D640,Baner,18,1.9,7,310,10.2,25.3,Rain,26.4,On time
+D641,Kothrud,20,0.8,3,120,5.2,21.3,Dry,14.6,On time
+D642,Kothrud,8,2.6,7,280,10.0,21.7,Dry,24.8,On time
+D643,Kothrud,17,1.0,1,50,5.0,29.5,Dry,12.2,On time
+D644,Aundh,18,4.4,3,130,5.2,25.6,Dry,30.6,Late
+D645,Kothrud,11,2.3,3,100,6.6,27.9,Rain,27.4,On time
+D646,Baner,16,1.0,2,100,6.3,31.1,Dry,12.5,On time
+D647,Baner,10,2.0,8,350,9.8,26.2,Dry,22.3,On time
+D648,Aundh,13,4.7,3,130,6.6,29.9,Dry,33.9,Late
+D649,Baner,13,3.7,4,130,8.0,28.7,Dry,30.5,Late
+D650,Kothrud,17,4.7,3,140,6.6,29.3,Dry,27.9,On time
+D651,Kothrud,13,3.1,7,290,12.3,28.5,Rain,35.9,Late
+D652,Kothrud,11,1.3,4,190,5.9,25.7,Rain,22.6,On time
+D653,Kothrud,15,3.1,8,330,14.7,27.4,Rain,39.4,Late
+D654,Aundh,19,3.5,8,320,10.5,22.8,Dry,33.2,Late
+D655,Kothrud,16,4.4,1,40,7.7,30.8,Dry,23.6,On time
+D656,Aundh,20,3.3,7,290,10.5,17.4,Rain,36.0,Late
+D657,Baner,18,1.6,5,260,11.6,25.5,Rain,24.6,On time
+D658,Kothrud,17,2.5,7,270,10.3,28.8,Dry,24.5,On time
+D659,Baner,18,1.8,1,20,4.5,26.9,Dry,20.4,On time
+D660,Baner,9,1.9,4,170,5.7,23.9,Dry,21.5,On time
+D661,Kothrud,13,6.4,7,290,9.4,29.2,Dry,37.8,Late
+D662,Baner,16,3.0,4,130,8.8,32.9,Dry,29.1,On time
+D663,Baner,20,3.2,2,50,6.1,20.4,Rain,29.2,On time
+D664,Kothrud,18,3.1,7,280,10.7,26.5,Dry,26.8,On time
+D665,Baner,11,2.4,1,40,4.9,26.7,Rain,23.0,On time
+D666,Kothrud,15,1.6,1,40,4.9,30.9,Dry,14.9,On time
+D667,Baner,9,1.7,5,230,9.6,21.0,Dry,17.4,On time
+D668,Baner,13,3.9,3,130,6.9,31.5,Dry,28.8,On time
+D669,Kothrud,10,0.8,5,190,7.3,26.0,Dry,13.0,On time
+D670,Kothrud,8,2.4,8,330,13.1,20.8,Dry,28.1,On time
+D671,Kothrud,14,2.7,4,170,7.6,26.7,Rain,27.5,On time
+D672,Baner,8,4.9,4,180,7.4,20.0,Dry,34.2,Late
+D673,Aundh,8,3.2,5,150,8.8,19.6,Dry,27.6,On time
+D674,Baner,13,5.1,6,250,8.6,31.1,Rain,39.6,Late
+D675,Kothrud,9,1.3,3,130,5.8,23.5,Dry,17.2,On time
+D676,Kothrud,10,0.8,4,200,5.9,24.4,Rain,23.8,On time
+D677,Aundh,15,2.9,3,120,8.3,31.8,Dry,28.1,On time
+D678,Kothrud,9,3.2,2,90,3.4,24.0,Dry,21.1,On time
+D679,Kothrud,20,4.8,2,50,6.1,21.7,Dry,30.2,Late
+D680,Kothrud,20,1.7,8,350,8.5,21.9,Dry,22.1,On time
+D681,Baner,19,4.6,1,60,2.6,24.1,Dry,34.0,Late
+D682,Kothrud,19,3.0,6,230,11.1,23.9,Dry,28.6,On time
+D683,Aundh,10,1.0,6,250,9.4,23.0,Rain,21.0,On time
+D684,Baner,16,1.0,7,280,11.4,29.0,Dry,16.8,On time
+D685,Baner,12,1.5,2,110,5.9,25.7,Rain,22.5,On time
+D686,Kothrud,13,4.1,3,120,6.6,32.2,Dry,28.2,On time
+D687,Kothrud,16,1.8,5,210,9.9,30.1,Dry,17.5,On time
+D688,Aundh,17,3.9,8,340,11.7,30.2,Dry,25.9,On time
+D689,Kothrud,15,1.7,4,160,9.4,31.0,Dry,20.5,On time
+D690,Kothrud,14,2.5,4,170,9.0,30.4,Rain,28.6,On time
+D691,Baner,9,2.7,8,370,9.7,22.5,Dry,24.4,On time
+D692,Kothrud,15,3.8,1,40,3.0,28.9,Dry,20.1,On time
+D693,Aundh,20,3.0,8,320,13.5,21.1,Dry,26.9,On time
+D694,Kothrud,11,3.5,4,190,9.4,28.5,Dry,56.9,Late
+D695,Baner,13,2.6,2,130,4.8,31.8,Dry,19.6,On time
+D696,Kothrud,12,3.0,6,270,11.1,28.5,Dry,23.7,On time
+D697,Kothrud,15,4.9,8,340,9.3,27.0,Rain,41.3,Late
+D698,Baner,12,1.8,8,340,8.8,27.2,Rain,25.6,On time
+D699,Kothrud,15,2.7,7,310,12.1,31.1,Dry,28.3,On time
+D700,Kothrud,15,2.0,7,320,9.7,30.3,Dry,22.5,On time
+D701,Baner,14,7.2,6,320,7.4,30.1,Dry,40.5,Late
+D702,Kothrud,20,3.3,4,220,5.9,19.5,Dry,23.1,On time
+D703,Aundh,9,3.0,7,270,12.2,23.5,Dry,29.8,On time
+D704,Aundh,13,3.6,5,230,11.3,29.5,Rain,34.6,Late
+D705,Aundh,14,4.6,4,200,7.1,30.9,Dry,31.3,Late
+D706,Kothrud,15,3.1,4,180,10.4,29.0,Dry,29.6,On time
+D707,Kothrud,12,5.5,6,250,7.6,27.7,Rain,39.4,Late
+D708,Baner,17,4.5,7,280,5.9,30.3,Dry,27.5,On time
+D709,Kothrud,20,2.8,6,270,9.0,20.9,Dry,24.1,On time
+D710,Aundh,13,4.5,4,180,9.6,30.5,Rain,34.7,Late
+D711,Aundh,11,3.8,2,90,6.0,25.7,Rain,33.6,Late
+D712,Kothrud,12,1.2,1,20,4.1,29.6,Dry,11.8,On time
+D713,Baner,13,5.8,2,40,7.1,31.4,Rain,40.3,Late
+D714,Baner,19,1.7,8,370,10.7,21.0,Rain,24.1,On time
+D715,Kothrud,19,4.2,5,190,9.0,23.8,Dry,32.8,Late
+D716,Kothrud,19,2.2,6,250,7.5,23.9,Dry,24.0,On time
+D717,Baner,20,1.7,7,260,11.6,19.7,Rain,28.6,On time
+D718,Kothrud,16,1.8,7,320,8.9,27.8,Rain,28.1,On time
+D719,Kothrud,14,5.0,5,200,7.6,33.4,Dry,33.2,Late
+D720,Kothrud,15,2.3,2,90,8.8,32.4,Dry,24.8,On time
+D721,Baner,15,2.9,5,270,8.6,30.1,Rain,35.9,Late
+D722,Aundh,19,2.3,6,280,12.2,22.8,Rain,37.1,Late
+D723,Baner,15,3.0,6,260,7.1,31.9,Dry,25.2,On time
+D724,Kothrud,15,2.3,7,260,10.2,29.0,Dry,25.6,On time
+D725,Kothrud,8,2.6,5,230,9.1,21.7,Dry,22.1,On time
+D726,Kothrud,18,1.5,5,230,10.1,23.2,Rain,28.4,On time
+D727,Baner,9,1.3,5,240,10.7,23.9,Dry,22.4,On time
+D728,Aundh,13,2.4,2,90,6.9,30.6,Rain,25.1,On time
+D729,Aundh,13,1.6,2,60,7.6,29.9,Rain,24.2,On time
+D730,Aundh,9,5.4,3,110,7.0,21.0,Rain,36.7,Late
+D731,Baner,19,2.2,4,190,9.4,22.5,Rain,28.3,On time
+D732,Aundh,15,3.1,2,100,7.5,29.1,Rain,30.0,On time
+D733,Aundh,13,4.4,5,220,9.3,32.0,Dry,27.8,On time
+D734,Kothrud,18,3.3,6,300,11.3,26.7,Dry,23.9,On time
+D735,Aundh,16,2.7,8,360,11.5,28.7,Dry,25.0,On time
+D736,Aundh,17,3.2,2,90,5.7,27.7,Rain,26.0,On time
+D737,Baner,15,0.6,2,90,4.5,26.6,Rain,20.2,On time
+D738,Aundh,18,2.6,8,300,10.6,24.7,Rain,29.4,On time
+D739,Aundh,18,0.9,7,280,11.1,24.1,Rain,22.5,On time
+D740,Baner,20,2.0,2,110,2.9,18.6,Rain,23.3,On time

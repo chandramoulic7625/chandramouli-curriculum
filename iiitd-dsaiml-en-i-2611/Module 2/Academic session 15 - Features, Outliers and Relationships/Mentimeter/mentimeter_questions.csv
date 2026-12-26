@@ -1,0 +1,32 @@
+﻿Q No,Life Area,Question Type,Question,New Words,Word Meanings,Option A,Option B,Option C,Option D,Correct Answer,Explanation,Concept Applied,LO_ID,Timer (sec)
+1,Banks,Select answer (Quiz),"A bank wants to predict whether a customer will close the account.
+The table has: customer_id, age, balance, closed (yes or no).
+Which column is the target?",Balance; Account,Balance: the money in an account. Account: where the bank keeps your money.,customer_id,closed,age,balance,B,"The target is what we want to predict. customer_id is only a label, so it is neither target nor feature.",Target and features,MLFOUND-004,45
+2,Movies,Select answer (Quiz),"For the length of 200 films, Q1 = 100 minutes and Q3 = 140 minutes.
+Which film is a separate dot on the boxplot?",Film; Dot,Film: a movie. Dot: a small round mark.,195 minutes,150 minutes,210 minutes,60 minutes,C,"The IQR is 40, so the limits are 100 − 60 = 40 and 140 + 60 = 200. Only 210 is outside.",Whisker rule,EDA-009,60
+3,Sports,Select answer (Quiz),"A boxplot of running times shows one dot far to the right.
+What should the coach do first?",Boxplot; Coach,Boxplot: a chart with a box for the middle half of the values. Coach: a person who trains players.,Find out what happened to that runner,Delete the runner from the table,Change the time to the average,Ignore the whole chart,A,"A dot is a question, not a mistake. The runner may have been hurt, or the time may be typed wrongly.",Outliers are checked first,EDA-009,45
+4,Vehicles,Select answer (Quiz),"A scatter plot shows the age of a bike on x and its price on y.
+The dots fall steadily from top left to bottom right, close to a straight line.
+How do you describe it?",Steadily; Price,Steadily: slowly and without jumps. Price: what you pay for something.,"Up, straight, strong","Down, curved, weak",No pattern,"Down, straight, strong",D,Older bikes have lower prices (down). The dots stay close to a line (straight and strong).,"Direction, form, strength",EDA-011,45
+5,Phones,Select answer (Quiz),"A phone's battery drains slowly at 20°C, but fast in the cold and fast in the heat.
+The scatter plot is a clear U shape, and r is about 0.
+What is the best reading?",Drain; Heat,Drain: run out slowly. Heat: high temperature.,There is no relationship between the two at all,"There is a clear curved relationship, which r cannot show",There is a strong straight line,The chart must be wrong,B,r measures only straight-line patterns. Always look at the plot as well.,"Curved, not weak",EDA-011,60
+6,Schooling,Select answer (Quiz),"Hours of video games and test marks have r = −0.7.
+Which sentence is right?",Video game; Marks,Video game: a game you play on a screen. Marks: the points you get in a test.,Games cause 70% of low marks,Students who play more tend to have higher marks,Students who play more tend to have lower marks,There is almost no link,C,"The minus sign means one goes up while the other goes down. r is not a percentage, and it does not prove a cause.",Sign and strength of r,STAT-012,45
+7,E-commerce,Select answer (Quiz),"A Flipkart seller looks at correlations with daily sales:
+discount: 0.65
+photos: 0.40
+star rating: 0.45
+seller's shoe size: 0.02
+Which three are worth a closer look?",Discount; Star rating,"Discount: money taken off the price. Star rating: points that buyers give, from 1 to 5.","discount, star rating, photos","shoe size, photos, discount",Only shoe size,"None, because none is above 0.9",A,The shortlist takes the values farthest from zero. 0.02 means almost no straight-line link.,Shortlist from a matrix,EDA-012,45
+8,Shopping,Select answer (Quiz),"An Ikea store explains delivery cost. In the matrix, ""weight in kg"" and ""weight in pounds"" have r = 1.00 with each other.
+What should it do?",Pound; Delivery cost,"Pound: a unit of weight, about 0.45 kg. Delivery cost: what it costs to bring the item home.","Keep both, two are better than one",Remove both,Add a third weight column,Keep only one of them,D,"They carry the same information in different units. This is a redundant pair, so one is enough.",Redundant pair,EDA-012,45
+9,Esports,Select answer (Quiz),"A Valorant coach counts wins:
+Morning: 12 wins in 20 matches
+Evening: 18 wins in 60 matches
+When does the team win more often?",Win; Often,Win: finish as the better team. Often: many times.,"Evening, because 18 is more than 12",Both are the same,Morning: 60% against 30%,It cannot be compared,C,Compare shares within each row: 12 ÷ 20 = 60% and 18 ÷ 60 = 30%. The evening only has more matches.,Row shares in a crosstab,EDA-013,60
+10,Stores,Select answer (Quiz),"Waiting times at two tea stalls, in minutes:
+Stall A: median 5, middle half from 4 to 6
+Stall B: median 5, middle half from 2 to 11
+What differs?",Median; Stall,Median: the middle value. Stall: a small open shop.,The centre,The spread,Nothing,The number of cups,B,"Both have the same centre (5). Stall B's middle half is 9 minutes wide, against 2 minutes at Stall A.",Compare centre and spread,EDA-014,45

@@ -19,6 +19,8 @@ Each session folder also has `Mentimeter/mentimeter_questions.csv`: 10 real-life
 | Module 2 | Academic session 12 - Pandas: Grouping and Merging | 2026-12-24 (Sheet31 tab) |
 | Module 2 | Masterclass 2 - Descriptive Statistics | 2026-12-29 (Sheet31 tab) |
 | Module 2 | Academic session 13 - Charts and AI Data Cleaning Prompts | 2026-12-31 (Sheet31 tab) |
+| Module 2 | Academic session 14 - First Look: Nulls, Duplicates, Histograms | 2027-01-05 |
+| Module 2 | Academic session 15 - Features, Outliers and Relationships | 2027-01-07 |
 
 ### Extra resources
 
@@ -30,3 +32,4 @@ Each session folder also has `Mentimeter/mentimeter_questions.csv`: 10 real-life
 | Academic sessions 5, 6, 7, 11 and Masterclass 1 | `Lecture Script/` | `instructor_script_lo_levels.md` (LO-level version, alongside the original) |
 | Academic session 11 - Pandas: Loading and Cleaning Data | `Pre reads/` | `pre_read_v2.md` (a second pre-read with a new scenario, alongside `pre_read.md`) |
 | Academic session 12, Masterclass 2, Academic session 13 | `Lecture Script/` | LO-level format from the start; session 13 has `data/` (2 CSVs) and 9 chart images in `images/` |
+| Academic sessions 14 and 15 | `Lecture Script/` | LO-level format from the start; each has `data/` (1 CSV) and 4 chart images in `images/` |

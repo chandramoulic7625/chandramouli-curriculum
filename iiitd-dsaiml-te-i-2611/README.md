@@ -35,3 +35,11 @@ Dates are from the current TE-I calendar. Its Module 1 dates overlap with the Mo
 ### LO-level lecture scripts
 
 `lecture-script-lo-levels.md` sits beside the unchanged `lecture-script.md` in Module 0 lecture 04 and Module 1 lectures 01–04. It is the LO-levels version: LO IDs and levels from the LO bank, 104 planned minutes plus a 16-minute buffer, optional quizzes, and a timed student try for every level 3+ LO. Module 1 lecture 04 also has `data/kalyani_vendor_policy.txt`, used by its LO-level script.
+
+## Module 5 — Python for Data
+
+The curriculum is identical to IIITD-DSAIML-TA-I-2611, so these docs are the same as [TA-I's Module 5](../iiitd-dsaiml-ta-i-2611/module-05-python-for-data/). `lecture-script.md` is already the LO-levels version.
+
+| Lecture | Calendar title | Date | Folder |
+|---|---|---|---|
+| 05 | Academic Session 5 - Variables and Condition Logic in Colab | 2027-01-06 | [lecture-05-variables-and-condition-logic-in-colab](module-05-python-for-data/lecture-05-variables-and-condition-logic-in-colab/) |

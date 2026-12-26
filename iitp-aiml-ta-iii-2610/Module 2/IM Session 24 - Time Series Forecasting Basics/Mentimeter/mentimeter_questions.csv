@@ -1,0 +1,26 @@
+﻿Q No,Life Area,Question Type,Question,New Words,Word Meanings,Option A,Option B,Option C,Option D,Correct Answer,Explanation,Concept Applied,LO_ID,Timer (sec)
+1,E-commerce,Select answer (Quiz),"An online store's daily orders grow slowly from January to December.
+They also jump every Sunday.
+What do we call the Sunday jump?",Jump; Daily,Jump: a sudden rise. Daily: every day.,Trend,Seasonality,Noise,Cycle,B,"It repeats on a fixed calendar, every 7 days, so it is seasonality. The slow growth is the trend.",Components of a time series,TS-001,45
+2,Vehicles,Select answer (Quiz),"Car sales rise for a few years and then fall for a few years. The ups and downs have no fixed length.
+Which part of a time series is this?",Sales; Fixed length,Sales: how many are sold. Fixed length: always the same amount of time.,Seasonality,Noise,Cycle,Trend,C,A cycle is a slow wave without a fixed length. Seasonality comes back after a known time.,Cycle and seasonality,TS-001,45
+3,Banks,Select answer (Quiz),"A bank forecasts daily cash withdrawals at an ATM. It shuffles 300 days and picks 60 test days at random.
+What is the problem?",ATM; Withdrawal,ATM: a machine that gives cash. Withdrawal: taking money out of your account.,60 test days are always too few for a forecast,Data with dates cannot be shuffled in Python,The test set can never contain any weekend days,Training contains days that come after the test days,D,The model sees the future of many test days. The score looks better than it will be in real life.,Leakage in a random split,TS-002,45
+4,Movies,Select answer (Quiz),"A cinema has daily ticket counts from 1 January to 31 December.
+It wants a fair test on the last 28 days. Which split is right?",Ticket; Fair,"Ticket: what you buy to enter. Fair: honest, without help from the answers.","Train on days up to 3 December, test on 4 to 31 December","Train on December, test on January to November instead",Put every 13th day of the year into the test set,"Shuffle the whole year, then keep any 28 days for testing",A,Training must end before the test begins. 4 to 31 December is 28 days.,Split by date,TS-027,45
+5,Phones,Select answer (Quiz),Which check proves that a dated split has no overlap in time?,Overlap; Check,Overlap: when two things share the same part. Check: test if something is right.,"len(train[""date""]) > len(test[""date""])","train[""date""].max() < test[""date""].min()",train.shape == test.shape,"train[""date""].min() < test[""date""].max()",B,The last training day must come before the first test day. The other lines can be true even when the dates mix.,Checking a time split,TS-027,60
+6,Stores,Select answer (Quiz),"A store sells this many umbrellas from Monday to Thursday:
+sales = pd.Series([5, 8, 6, 9])
+print(sales.shift(1).tolist())
+What prints?",Umbrella; Shift,Umbrella: something you hold to stay dry in the rain. Shift: move.,"[8.0, 6.0, 9.0, nan]","[5, 8, 6, 9]","[nan, 5.0, 8.0, 6.0]","[0, 5, 8, 6]",C,"shift(1) moves each value one row down. Each day now shows the day before, and Monday has no day before.",Lag feature,FEAT-023,60
+7,Shopping,Select answer (Quiz),"A Lulu Mall shop builds a feature to forecast today's sales:
+sales.rolling(7).mean()
+Why is this feature unsafe?",Feature; Unsafe,Feature: a column the model learns from. Unsafe: likely to cause a problem.,"A rolling window needs at least 30 days, and never only 7","It gives a text value, which a model cannot read as a number","The mean cannot be used in forecasting, only the median can","The window includes today's sales, which we do not know yet",D,The 7-day window ends today. Use sales.shift(1).rolling(7).mean() so that it uses only past days.,No present value in a window,FEAT-023,60
+8,Schooling,Select answer (Quiz),"A school canteen sells more on Fridays. Last Friday it sold 90 plates. Yesterday, on Thursday, it sold 50.
+What is the seasonal-naive forecast for today, Friday?",Canteen; Plate,Canteen: the place at school where you buy food. Plate: one serving of food.,90,50,70,140,A,"With a weekly pattern, the forecast repeats the same weekday of last week: 90.",Seasonal-naive forecast,TS-022,45
+9,Sports,Select answer (Quiz),"A stadium tests two forecasts on the same 4 weeks. The average error is:
+model: 14 tickets
+same day last week: 11 tickets
+What should the stadium do?",Stadium; Average error,"Stadium: a large place where matches are played. Average error: how far the forecast is off, on average.","Use the model, because a trained model is always safer",Test the model on the training weeks and use that score,Shuffle all the weeks together and test both of them again,Use the simple rule for now and find out why the model is worse,D,The model must beat the simple rule on the same unseen weeks. 14 is worse than 11.,Model against baseline,TS-030,45
+10,E-commerce,Select answer (Quiz),"On the same 28 unseen days, a baseline is off by 20 parcels a day. A new model is off by 15.
+How much better is the model than the baseline?",Parcel; Baseline,Parcel: a packed box sent to a customer. Baseline: the simple method you compare with.,5% better,25% better,33% better,75% better,B,(20 − 15) ÷ 20 = 0.25. The improvement is measured against the baseline's error.,Improvement over the baseline,TS-030,60
